@@ -2,4 +2,11 @@ name:
   en: Furong Jia
   zh: 贾馥榕
 role: phd
+title:
+  en: Direct-entry PhD Student
+  zh: 直博生
 enrollmentYear: 2022
+interests:
+  en: LLM Post-Training, Agents, and Reinforcement Learning
+  zh: LLM 后训练、Agent 与强化学习
+avatar: ./avatars/furong-jia.jpg
