@@ -1,5 +1,14 @@
 # Research themes. Every project points to one of these ids.
 # Draft names; confirm with the PI before launch.
+- id: agent
+  code: T5
+  order: 5
+  name:
+    en: Agents & Agentic RL
+    zh: 智能体与智能体强化学习
+  description:
+    en: Agents that learn to search, reason and verify evidence through tool use and reinforcement learning.
+    zh: 通过工具调用与强化学习，探索证据搜索、推理与验证的智能体方法。
 - id: perception
   code: T1
   order: 1
