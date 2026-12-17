@@ -3,4 +3,6 @@ name:
   zh: 代灵
 role: phd
 enrollmentYear: 2025
+interests:
+  en: Frontier MLLMs; Agent; GeoAI
 avatar: ./avatars/ling-dai.jpg
