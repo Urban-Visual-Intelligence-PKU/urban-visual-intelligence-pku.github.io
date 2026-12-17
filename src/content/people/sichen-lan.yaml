@@ -6,6 +6,15 @@ enrollmentYear: 2026
 interests:
   en: GeoAI; GIS; geospatial representation learning
   zh: 地理空间人工智能；GIS；地理空间表征学习
+bio:
+  en: |
+    PhD student at the Institute of Remote Sensing and GIS, School of Earth and Space Sciences, Peking University, advised by Prof. Fan Zhang.
+
+    B.S. from the Faculty of Geographical Science, Beijing Normal University.
+  zh: |
+    北京大学地球与空间科学学院遥感与地理信息系统研究所博士研究生（直博），师从张帆研究员。
+
+    本科毕业于北京师范大学地理科学学部。
 avatar: ./avatars/sichen-lan.jpg
 email: lansichen26@stu.pku.edu.cn
 links:
