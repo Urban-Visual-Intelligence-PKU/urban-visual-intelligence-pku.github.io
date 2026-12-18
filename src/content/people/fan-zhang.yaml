@@ -4,26 +4,26 @@ name:
 role: pi
 since: 2023
 title:
-  en: Research Professor, PhD Supervisor
-  zh: 研究员、博士生导师
+  en: Research Professor, Assistant Professor, PhD Supervisor
+  zh: 研究员、助理教授、博士生导师
 interests:
   en: GeoAI, urban data science, urban visual intelligence
   zh: 地理人工智能；城市数据科学；城市视觉智能
 bio:
   en: >-
-    Fan Zhang is a research professor and PhD supervisor at the Institute of Remote Sensing and GIS,
-    Peking University. He previously served as an assistant professor at the Hong Kong University of
-    Science and Technology and a Senior Research Fellow at MIT, where he led the Urban Visual
+    Fan Zhang is a research professor, assistant professor, and PhD supervisor at the Institute of
+    Remote Sensing and GIS, Peking University. He previously served as an assistant professor at the
+    Hong Kong University of Science and Technology and a Senior Research Fellow at MIT, where he led the Urban Visual
     Intelligence Group at the MIT Senseable City Laboratory. He was selected for China's national
-    talent recruitment program for outstanding young researchers overseas and has been recognized
-    as a Highly Cited Researcher by Clarivate and among the World's Top 2% Scientists.
+    talent recruitment program for outstanding young researchers overseas. Clarivate named him a
+    Highly Cited Researcher, and Elsevier included him in its list of the world's top 2% of scientists.
     His research focuses on geospatial artificial intelligence (GeoAI), computer vision, and urban
-    big data analytics. He has developed an integrated methodological framework spanning multimodal
-    geospatial sensing, representation learning for large-scale geospatial data, and the identification
-    of complex urban spatial patterns for scientific discovery. His work has been published in
-    Nature, Nature Cities, Nature Climate Change, Nature Communications, and PNAS, among others.
+    big data analytics. He has developed a theoretical and methodological framework that integrates
+    multimodal geospatial sensing and representation learning for large-scale geospatial data to
+    identify complex spatial patterns in cities and advance scientific discovery. His work has been
+    published in Nature, Nature Cities, Nature Climate Change, Nature Communications, and PNAS, among others.
   zh: >-
-    张帆，北京大学遥感与地理信息系统研究所研究员、博士生导师。曾任香港科技大学助理教授、麻省理工学院高级研究员、感知城市实验室（MIT Senseable City Laboratory）城市视觉智能组负责人。入选国家海外高层次青年人才引进计划、科睿唯安“全球高被引科学家”及全球前2%顶尖科学家榜单。长期从事地理人工智能、计算机视觉与城市大数据挖掘研究，构建了涵盖多模态地理空间感知、地理大数据表示学习、城市复杂空间模式识别与科学发现的技术方法体系。相关成果发表于 Nature、Nature Cities、Nature Climate Change、Nature Communications、PNAS 等期刊。
+    张帆，北京大学遥感与地理信息系统研究所研究员、助理教授、博士生导师。曾任香港科技大学助理教授、麻省理工学院高级研究员、感知城市实验室（MIT Senseable City Laboratory）城市视觉智能组负责人。入选国家海外高层次青年人才引进计划、Clarivate“全球高被引科学家”、Elsevier“全球前2%顶尖科学家”榜单。长期从事地理人工智能、计算机视觉与城市大数据挖掘研究，构建了涵盖多模态地理空间感知、地理大数据表示学习、城市复杂空间模式识别与科学发现的理论方法体系。相关成果发表于 Nature、Nature Cities、Nature Climate Change、Nature Communications、PNAS 等期刊。
 avatar: ./avatars/fan-zhang.webp
 email: fanzhanggis@pku.edu.cn
 links:
