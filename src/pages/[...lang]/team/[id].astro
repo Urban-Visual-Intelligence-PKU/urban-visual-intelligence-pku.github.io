@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import { Image } from 'astro:assets';
 import Avatar from '../../../components/Avatar.astro';
 import ProjectRow from '../../../components/ProjectRow.astro';
-import { getLang, href, pick, useT, type UIKey } from '../../../i18n';
+import { getLang, href, pick, useT, type Localized, type UIKey } from '../../../i18n';
 import { markdown } from '../../../lib/markdown';
 import { altName as getAltName, getPeople, getAllProjects, getThemes, projectsOf, years } from '../../../lib/data';
 
@@ -20,6 +20,10 @@ const d = person.data;
 const mine = projectsOf(person.id, projects);
 const links = Object.entries(d.links).filter(([, url]) => url) as [string, string][];
 const altName = getAltName(person, lang);
+// CV sections in page order; only the ones the person filled in are shown.
+const cvKeys = ['education', 'experience', 'projects', 'awards', 'teaching', 'service'] as const;
+const cv = cvKeys.map((key) => ({ key, entries: d.cv?.[key] ?? [] })).filter((s) => s.entries.length);
+const period = (p: Localized | string | undefined) => (typeof p === 'string' ? p : pick(p, lang));
 ---
 
 <Base lang={lang} title={pick(d.name, lang)} description={pick(d.interests, lang)}>
@@ -27,15 +31,18 @@ const altName = getAltName(person, lang);
     <p class="back"><a href={`${href(lang, '/')}#team`}>← {t('nav.people')}</a></p>
     <header class="head">
       {
-        // The PI's photo keeps the home page's 4:5 portrait crop; everyone else gets the round avatar.
-        d.role === 'pi' && d.avatar
-          ? <Image class="portrait" src={d.avatar} alt={pick(d.name, lang)} width={320} />
-          : <Avatar person={person} size={120} />
+        // A `portrait` photo, and the PI's avatar, are shown as the home page's 4:5 portrait crop; everyone else gets the round avatar.
+        d.portrait
+          ? <Image class="portrait own" src={d.portrait} alt={pick(d.name, lang)} width={320} />
+          : d.role === 'pi' && d.avatar
+            ? <Image class="portrait" src={d.avatar} alt={pick(d.name, lang)} width={320} />
+            : <Avatar person={person} size={120} />
       }
       <div class="txt">
         <p class="eyebrow">{t(`member.${d.role}`)}{years(person, lang) && ` · ${years(person, lang)}`}</p>
         <h1>{pick(d.name, lang)}{altName && <small>{altName}</small>}</h1>
         {d.title && <p class="title">{pick(d.title, lang)}</p>}
+        {d.motto && <p class="motto">{pick(d.motto, lang)}</p>}
         <p class="int">{pick(d.interests, lang)}</p>
         {d.role === 'alumni' && d.now && <p class="int">{t('people.now')}: {pick(d.now, lang)}</p>}
         {d.bio && <div class:list={['bio prose', { 'wide-only': d.bioShort }]} set:html={markdown(pick(d.bio, lang))} />}
@@ -51,7 +58,16 @@ const altName = getAltName(person, lang);
       </div>
     </header>
 
-    <section class="section">
+    {
+      cv.length > 0 && (
+        <nav class="secnav" aria-label={t('people.sections')}>
+          <a href="#publications" aria-current="true">{t('people.projects')}</a>
+          {cv.map((s) => <a href={`#${s.key}`}>{t(`cv.${s.key}`)}</a>)}
+        </nav>
+      )
+    }
+
+    <section class="section" id="publications">
       <div class="sec-head"><h2>{t('people.projects')}</h2></div>
       {
         mine.length ? (
@@ -65,8 +81,49 @@ const altName = getAltName(person, lang);
         )
       }
     </section>
+
+    {
+      cv.map((s) => (
+        <section class="section" id={s.key}>
+          <div class="sec-head"><h2>{t(`cv.${s.key}`)}</h2></div>
+          <ul class="cv">
+            {s.entries.map((e) => (
+              <li>
+                <span class="when">{period(e.period)}</span>
+                <div>
+                  <p class="what">
+                    <b>{e.url ? <a href={e.url} target="_blank" rel="noopener">{pick(e.title, lang)}</a> : pick(e.title, lang)}</b>
+                    {e.role && <span> · {pick(e.role, lang)}</span>}
+                  </p>
+                  {e.detail && <p class="detail">{pick(e.detail, lang)}</p>}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
   </div>
 </Base>
+
+<script>
+  // Section bar: mark the section being read. The last section whose heading has passed the bar wins.
+  const bar = document.querySelector<HTMLElement>('.secnav');
+  if (bar) {
+    const links = [...bar.querySelectorAll<HTMLAnchorElement>('a')];
+    const targets = links.map((a) => document.getElementById(a.hash.slice(1))!);
+    const mark = () => {
+      const line = bar.getBoundingClientRect().bottom + 80;
+      let on = 0;
+      targets.forEach((el, i) => { if (el.getBoundingClientRect().top <= line) on = i; });
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) on = links.length - 1;
+      links.forEach((a, i) => (i === on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    };
+    addEventListener('scroll', mark, { passive: true });
+    addEventListener('resize', mark);
+    mark();
+  }
+</script>
 
 <style>
   .back { margin: 40px 0 24px; font-size: 14px; }
@@ -76,16 +133,41 @@ const altName = getAltName(person, lang);
   .txt { min-width: 0; }
   h1 { font-size: clamp(30px, 4vw, 44px); margin-top: 8px; }
   h1 small { font-family: var(--font-body); font-weight: 400; font-size: 18px; color: var(--muted); margin-left: 12px; }
+  .portrait.own { object-position: 50% 50%; }
   .title { color: var(--accent); font-weight: 600; margin: 8px 0 0; }
+  .motto { font-family: var(--font-display); font-size: 18px; line-height: 1.45; margin: 12px 0 4px; padding-left: 14px; border-left: 2px solid var(--accent); }
   .int { color: var(--muted); margin: 8px 0 0; }
   .bio { margin: 14px 0 0; }
   .link-row { margin-top: 16px; align-items: center; }
   .mail { font-family: var(--font-mono); font-size: 13.5px; user-select: all; margin-right: 8px; }
   .list { border-top: 1px solid var(--line); margin-top: -24px; }
   .none { color: var(--muted); }
+
+  /* Section bar under the profile; it stays below the site header while the page scrolls. */
+  .secnav { --bar-h: 45px; position: sticky; top: 61px; z-index: 10; display: flex; gap: 0 24px; overflow-x: auto; scrollbar-width: none; margin-top: 36px; border-block: 1px solid var(--line); background: var(--bg); }
+  .secnav::-webkit-scrollbar { display: none; }
+  .secnav a { flex: none; padding: 11px 0 10px; border-bottom: 2px solid transparent; font-size: 14px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+  .secnav a:hover { color: var(--accent); }
+  .secnav a[aria-current] { color: var(--ink); font-weight: 600; border-bottom-color: var(--accent); }
+  .secnav ~ .section { scroll-margin-top: calc(var(--anchor-top) - var(--section-pad) + 45px); }
+  .secnav + .section { padding-top: 40px; }
+
+  .cv { list-style: none; margin: -24px 0 0; padding: 0; }
+  .cv li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .when { font-family: var(--font-mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 3px; }
+  .what, .detail { margin: 0; }
+  .what b { font-weight: 600; }
+  .what a { text-decoration: none; }
+  .what a:hover { text-decoration: underline; }
+  .detail { color: var(--muted); font-size: 14.5px; }
   @media (max-width: 600px) { .head { flex-direction: column; gap: 16px; } }
   @media (max-width: 640px) {
     .back { margin: 20px 0 16px; }
     .list { margin-top: 0; }
+    .secnav { top: var(--head-h); margin-top: 24px; margin-inline: -20px; padding-inline: 20px; }
+    .secnav + .section { padding-top: 28px; }
+    .cv { margin-top: -24px; }
+    .cv li { grid-template-columns: 1fr; padding: 12px 0; }
+    .when { padding-top: 0; }
   }
 </style>

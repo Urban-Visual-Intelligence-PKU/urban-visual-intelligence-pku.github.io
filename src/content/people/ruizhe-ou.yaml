@@ -7,27 +7,137 @@ enrollmentYear: 2026
 interests:
   en: GeoAI; remote sensing multimodal LLMs and agents; urban perception and spatial reasoning
   zh: 地理空间人工智能（GeoAI）；遥感多模态大模型与智能体；城市感知与空间推理
+motto:
+  en: Taste and ideas are mine. AI is the staff I swing.
+  zh: 审美与思想归我，AI 金箍棒也归我。
 bio:
   en: |
     PhD student at the Urban Visual Intelligence Lab, Institute of Remote Sensing and GIS, Peking University, advised by Prof. Fan Zhang. I'm exploring applications of AI in science.
 
     I'm from Qinzhou, Guangxi, and speak Cantonese; Richie Au is my name in Cantonese romanization.
-
-    M.Eng. in Artificial Intelligence, School of Artificial Intelligence, Beijing University of Posts and Telecommunications, 2026.
-
-    B.Eng. in Telecommunications Engineering with Management, Beijing University of Posts and Telecommunications and Queen Mary University of London, 2023, First Class Honours.
   zh: |
     北京大学遥感与地理信息系统研究所城市视觉智能实验室博士研究生，师从张帆研究员，致力于探索 AI 在科学场景中的应用。
 
     我来自广西钦州，说粤语，Richie Au 是我名字的粤语拼音。
-
-    2026 年硕士毕业于北京邮电大学人工智能学院，人工智能专业，工学硕士。
-
-    2023 年本科毕业于北京邮电大学与伦敦玛丽女王大学，电信工程及管理专业，工学学士，一等学位（First Class）。
 bioShort:
-  en: Advised by Prof. Fan Zhang, exploring applications of AI in science. M.Eng. from Beijing University of Posts and Telecommunications; B.Eng. from BUPT and Queen Mary University of London.
-  zh: 师从张帆研究员，探索 AI 在科学场景中的应用。硕士毕业于北京邮电大学，本科毕业于该校与伦敦玛丽女王大学。
+  en: Advised by Prof. Fan Zhang, exploring applications of AI in science. From Qinzhou, Guangxi; Richie Au is my name in Cantonese romanization.
+  zh: 师从张帆研究员，探索 AI 在科学场景中的应用。来自广西钦州，Richie Au 是我名字的粤语拼音。
 avatar: ./avatars/ruizhe-ou.jpg
+portrait: ./avatars/ruizhe-ou-portrait.jpg
 email: ouruizhe26@stu.pku.edu.cn
 links:
   github: https://github.com/Norman-Ou
+cv:
+  education:
+    - period: { en: 2026 – present, zh: 2026 – 至今 }
+      title: { en: Peking University, zh: 北京大学 }
+      role: { en: PhD student, zh: 博士研究生 }
+      detail:
+        en: Institute of Remote Sensing and GIS. Advisor, Fan Zhang
+        zh: 遥感与地理信息系统研究所，导师张帆
+    - period: 2023 – 2026
+      title: { en: Beijing University of Posts and Telecommunications, zh: 北京邮电大学 }
+      role: { en: M.Eng. in Artificial Intelligence, zh: 工学硕士，人工智能 }
+      detail:
+        en: Pattern Recognition Lab, School of Artificial Intelligence. Advisor, Chuang Zhang
+        zh: 人工智能学院模式识别实验室，导师张闯
+    - period: 2019 – 2023
+      title:
+        en: Beijing University of Posts and Telecommunications & Queen Mary University of London
+        zh: 北京邮电大学 & 伦敦玛丽女王大学
+      role: { en: B.Eng. in Telecommunications Engineering with Management, zh: 工学学士，电信工程及管理 }
+      detail:
+        en: First Class Honours. Outstanding Graduate of BUPT
+        zh: 一等荣誉学位（First Class Honours），北京邮电大学优秀毕业生
+  experience:
+    - period: { en: 2025.03 – present, zh: 2025.03 – 至今 }
+      title: { en: Mewtant }
+      role: { en: Algorithm Engineer, zh: 算法工程师 }
+      detail:
+        en: Anime image generation, a retrieval-augmented prompt assistant, and text moderation models
+        zh: 动漫图像生成、检索增强的提示词助手、文本风控模型
+    - period: 2025.10 – 2025.12
+      title: { en: China Academy of Railway Sciences, zh: 中国铁道科学研究院 }
+      role: { en: Intern, zh: 实习生 }
+      detail:
+        en: An agent for patent search, summarization and technical report generation
+        zh: 专利检索、总结与技术报告生成智能体
+    - period: 2023.09 – 2024.12
+      title: { en: Kunlun Tech, zh: 昆仑万维 }
+      role: { en: Algorithm Engineer, zh: 算法工程师 }
+      detail:
+        en: "Multimodal content understanding and generation: image generation for Linky AI, and understanding and continuing multi-panel comics"
+        zh: 多模态内容理解与生成：Linky AI 图像生成，多格漫画理解与续写
+  projects:
+    - period: "2026.10"
+      title: { en: Urban Visual Intelligence Lab website, zh: 城市视觉智能实验室网站 }
+      role: { en: urbanvis.org }
+      detail:
+        en: Started the site and lead its design and development. A bilingual Astro static site with a validated content model for members, publications and news, which members can update through an AI coding assistant that follows the site's rules
+        zh: 发起并主导设计与开发。Astro 静态站，中英双语；为成员、成果和动态设计了带校验的内容模型，成员可以让 AI 编程助手按规范自助提交内容
+    - period: "2026.03"
+      title: { en: Classroom attendance mini program, zh: 课堂考勤小程序 }
+      role: { en: "International School, BUPT", zh: 北京邮电大学国际学院 }
+      detail:
+        en: Built on my own. A WeChat Mini Program with a FastAPI backend; teaching assistants record attendance against the timetable, upload classroom photos and export the results as spreadsheets
+        zh: 独立开发。微信小程序前端，FastAPI 后端；助教按课表记录到课人数、上传课堂照片，考勤结果导出为表格
+    - period: "2023.06"
+      title:
+        en: "Guomai Shanhe: an intelligent production platform for remote sensing data"
+        zh: 国脉山河：遥感数据要素智能生产平台
+      detail:
+        en: Project lead of a 14-person team. React, FastAPI, PostgreSQL and Kubernetes; brought AI-assisted annotation and crowdsourced collaboration into remote sensing data production. Registered software copyright; national bronze award, China International "Internet+" competition
+        zh: 项目负责人，带领 14 人团队。React、FastAPI、PostgreSQL、Kubernetes；把 AI 辅助标注和众包协作引入遥感数据生产。获软件著作权、“互联网+”全国铜奖
+  awards:
+    - period: 2024
+      title:
+        en: ISPRS contest on intelligent interpretation for multimodal remote sensing applications
+        zh: ISPRS 多模态遥感应用算法智能解译大赛
+      detail:
+        en: First place in the final algorithm round (1 of 138); overall runner-up
+        zh: 决赛算法冠军（1/138），综合亚军
+    - period: 2024
+      title:
+        en: China International College Students' "Internet+" Innovation and Entrepreneurship Competition
+        zh: 中国国际“互联网+”大学生创新创业大赛
+      detail:
+        en: National bronze award, for the Guomai Shanhe project
+        zh: 全国铜奖，「国脉山河」项目
+    - period: 2021
+      title:
+        en: National Undergraduate Embedded Chip and System Design Competition
+        zh: 全国大学生嵌入式芯片与系统设计竞赛
+      detail:
+        en: Second prize in the national finals; project lead
+        zh: 全国总决赛二等奖，项目负责人
+    - period: 2019 – 2026
+      title: { en: "First-class scholarship, BUPT", zh: 北京邮电大学一等奖学金 }
+      detail:
+        en: Four years as an undergraduate and three as a master's student
+        zh: 本科四年、硕士三年
+  teaching:
+    - period: 2023 – 2025
+      title: { en: "International School, BUPT", zh: 北京邮电大学国际学院 }
+      role: { en: Lead teaching assistant, zh: 助教负责人 }
+      detail:
+        en: "Courses of the joint programme with Queen Mary University of London: Software Engineering, Smart Infrastructure and Data Analytics, Embedded Systems. Coordinated more than 50 teaching assistants; named Excellent TA Lead"
+        zh: 伦敦玛丽女王大学联合项目课程：软件工程、智能基础设施与数据分析、嵌入式系统。统筹 50 余名助教，获评优秀助教负责人
+    - period: "2021.09"
+      title: { en: Supervised an undergraduate final-year project at BUPT, zh: 指导北京邮电大学本科生毕业设计 }
+      detail:
+        en: "DiffuMorph: a diffusion model that translates 3D brain MRI between modalities, from newborns to adults"
+        zh: DiffuMorph：覆盖新生儿到成年人的 3D 脑部 MRI 模态转换扩散模型
+  service:
+    - period: 2022.03 – 2022.05
+      title: { en: Community epidemic-response information system in Qinzhou, zh: 钦州社区防疫信息系统 }
+      detail:
+        en: During a community lockdown, built a resident registration and statistics system on my own in two days, serving more than 5,000 residents. Named Outstanding Volunteer and Advanced Youth of Qinzhou
+        zh: 社区封控期间两天内独立开发居民信息登记与统计系统，服务五千余名居民。获评钦州市优秀志愿者、先进青年
+    - period: 2020 – 2022
+      title:
+        en: Ningming team of the Beijing–Guangxi students' "Zhuangmiao" programme
+        zh: 京桂学子「壮苗计划」宁明支队
+      role: { en: Summer volunteer teacher, zh: 暑期支教 }
+      detail:
+        en: Taught left-behind children at Ningming Middle School in Chongzuo, with classes on telecommunications, Scratch programming and AI drawing
+        zh: 在崇左市宁明中学为留守儿童开设通信科普、Scratch 编程和 AI 绘画课程
