@@ -117,10 +117,15 @@ const period = (p: Localized | string | undefined) => (typeof p === 'string' ? p
       let on = 0;
       targets.forEach((el, i) => { if (el.getBoundingClientRect().top <= line) on = i; });
       if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) on = links.length - 1;
+      if (links[on].hasAttribute('aria-current')) return;
       links.forEach((a, i) => (i === on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+      // On a narrow screen the bar scrolls sideways: keep the current link in view, centred.
+      const a = links[on];
+      bar.scrollTo({ left: a.offsetLeft - (bar.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
     };
     addEventListener('scroll', mark, { passive: true });
     addEventListener('resize', mark);
+    links[0].removeAttribute('aria-current');
     mark();
   }
 </script>
@@ -144,7 +149,7 @@ const period = (p: Localized | string | undefined) => (typeof p === 'string' ? p
   .none { color: var(--muted); }
 
   /* Section bar under the profile; it stays below the site header while the page scrolls. */
-  .secnav { --bar-h: 45px; position: sticky; top: 61px; z-index: 10; display: flex; gap: 0 24px; overflow-x: auto; scrollbar-width: none; margin-top: 36px; border-block: 1px solid var(--line); background: var(--bg); }
+  .secnav { position: sticky; top: 61px; z-index: 10; display: flex; gap: 0 24px; overflow-x: auto; scrollbar-width: none; margin-top: 36px; border-block: 1px solid var(--line); background: var(--bg); }
   .secnav::-webkit-scrollbar { display: none; }
   .secnav a { flex: none; padding: 11px 0 10px; border-bottom: 2px solid transparent; font-size: 14px; color: var(--muted); text-decoration: none; white-space: nowrap; }
   .secnav a:hover { color: var(--accent); }
@@ -160,13 +165,26 @@ const period = (p: Localized | string | undefined) => (typeof p === 'string' ? p
   .what a { text-decoration: none; }
   .what a:hover { text-decoration: underline; }
   .detail { color: var(--muted); font-size: 14.5px; }
-  @media (max-width: 600px) { .head { flex-direction: column; gap: 16px; } }
+  /* Phones: the photo sits to the left of the name; everything from the motto down runs the full width. */
+  @media (max-width: 640px) {
+    .head { display: block; }
+    .head::after { content: ''; display: block; clear: both; }
+    .portrait, .head :global(.av) { float: left; margin: 0 16px 12px 0; }
+    .portrait { width: 96px; }
+    .head :global(.av) { width: 88px !important; height: 88px !important; }
+    .txt { display: contents; }
+    .eyebrow { padding-top: 14px; }
+    .head:has(.portrait) .eyebrow { padding-top: 24px; }
+    h1 small { display: block; margin: 2px 0 0; font-size: 16px; }
+    .motto, .int, .bio, .link-row { clear: left; }
+    .head :global(.initials) { font-size: 32px !important; }
+  }
   @media (max-width: 640px) {
     .back { margin: 20px 0 16px; }
     .list { margin-top: 0; }
     .secnav { top: var(--head-h); margin-top: 24px; margin-inline: -20px; padding-inline: 20px; }
     .secnav + .section { padding-top: 28px; }
-    .cv { margin-top: -24px; }
+    .cv { margin-top: 0; border-top: 1px solid var(--line); }
     .cv li { grid-template-columns: 1fr; padding: 12px 0; }
     .when { padding-top: 0; }
   }
