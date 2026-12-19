@@ -8,6 +8,19 @@ const localized = z.object({
   zh: z.string().min(1).optional(),
 });
 
+// One line of a person's CV sections (education, experience, ...).
+const cvEntry = z.object({
+  // When, as free text: "2023 – 2026", "2025.03", "2024". Give { en, zh } when the two languages differ ("2026 – present" / "2026 – 至今").
+  period: z.union([localized, z.coerce.string().min(1)]).optional(),
+  // The school, employer, project or award.
+  title: localized,
+  // Degree, position or role, shown after the title.
+  role: localized.optional(),
+  // One or two sentences shown underneath. Plain text.
+  detail: localized.optional(),
+  url: z.url().optional(),
+});
+
 const themes = defineCollection({
   loader: file('src/content/themes.yaml'),
   schema: z.object({
@@ -39,6 +52,23 @@ const people = defineCollection({
       // For alumni: where they are now.
       now: localized.optional(),
       avatar: image().optional(),
+      // Optional upright photo for the person page, shown as a 4:5 portrait in place of the round avatar. Cards keep `avatar`.
+      portrait: image().optional(),
+      // Optional one-line motto shown under the name on the person page. The two languages need not be translations of each other.
+      motto: localized.optional(),
+      // Optional CV sections on the person page, each a list of entries in the order to show them. With any of them
+      // present the page gets a section bar under the profile.
+      cv: z
+        .object({
+          education: z.array(cvEntry),
+          experience: z.array(cvEntry),
+          projects: z.array(cvEntry),
+          awards: z.array(cvEntry),
+          teaching: z.array(cvEntry),
+          service: z.array(cvEntry),
+        })
+        .partial()
+        .optional(),
       email: z.string().optional(),
       links: z
         .object({

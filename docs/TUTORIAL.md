@@ -59,6 +59,7 @@ claude   # 或 codex
     #     1. 统一生成式感知学习
     #     2. 无人机视频理解
     # bioShort:             # 选填，手机端简介，同样是 en/zh；填了以后手机上用它代替 bio
+    # portrait / motto / cv # 选填，个人页的竖版照片、座右铭和履历栏目，见下方「写个人简介」
     avatar: ./avatars/ruizhe-ou.jpg   # 没有头像就删掉这一行
     links:
       github: https://github.com/Norman-Ou
@@ -203,6 +204,34 @@ bio:
 bioShort:
   en: PhD student working on remote sensing multimodal LLMs.
   zh: 博士生，研究遥感多模态大模型。
+```
+
+### 竖版照片、座右铭和履历（portrait、motto、cv）
+
+这三项都是选填，只影响个人页（`/team/<你的 id>/`），首页卡片不变。
+
+- `portrait`：竖版照片。填了以后个人页用它代替圆形头像，按 4:5 裁切显示。建议至少 640×800 像素，人在画面中间，放在 `src/content/people/avatars/`。
+- `motto`：一句座右铭，显示在姓名下面。`en` 和 `zh` 不必互为翻译。
+- `cv`：履历栏目，显示在「学术成果」后面。可以填 `education`（教育经历）、`experience`（工作经历）、`projects`（项目经历）、`awards`（荣誉奖项）、`teaching`（教学与指导）、`service`（社会实践），只填需要的。填了任意一个，简介下面会出现一条栏目导航。
+
+每个栏目是一个列表，按你写的顺序显示。每一条有 `title`（学校、单位、项目或奖项，必填）、`period`（时间，自由书写）、`role`（学位、职位或角色，显示在 title 后面）、`detail`（一两句说明，纯文字）、`url`（给 title 加链接）。
+
+```yaml
+portrait: ./avatars/ruizhe-ou-portrait.jpg
+motto:
+  en: Build the thing right.
+  zh: 把事情做对。
+cv:
+  education:
+    - period: { en: 2026 – present, zh: 2026 – 至今 }   # 中英文不同时分开写
+      title: { en: Peking University, zh: 北京大学 }
+      role: { en: PhD student, zh: 博士研究生 }
+      detail:
+        en: Institute of Remote Sensing and GIS
+        zh: 遥感与地理信息系统研究所
+  awards:
+    - period: 2024                                      # 中英文相同时直接写
+      title: { en: Some Award, zh: 某某奖 }
 ```
 
 ### 容易写错的地方
