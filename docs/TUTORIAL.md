@@ -45,7 +45,7 @@ claude   # 或 codex
     role: phd               # pi | postdoc | phd | master | undergrad | alumni
     since: 2024             # 入组年份
     interests:
-      en: Multimodal LLMs for remote sensing
+      en: Multimodal LLMs for Remote Sensing
       zh: 面向遥感的多模态大模型
     # bio:                  # 选填，个人简介，显示在个人页；支持 Markdown 列表，写法见下方「写个人简介」
     #   en: |
@@ -69,6 +69,8 @@ claude   # 或 codex
 4. 点 **Commit changes…**，选择 **Create a new branch**（分支名例如 `add/ruizhe-ou`），然后点 **Propose changes**。
 5. 上传头像：切换到刚建的分支，进入 `src/content/people/avatars/`，点 **Add file → Upload files**，上传 `ruizhe-ou.jpg`，提交到同一个分支。头像要求：接近正方形，至少 400×400 像素，小于 2 MB，文件名与 `avatar` 一致。
 6. 点 **Create pull request**，标题写「添加成员：Ruizhe Ou」。
+
+研究领域的英文每个单词首字母大写（and、for、of 等虚词小写），不同领域之间用分号 `; ` 隔开，例如 `GeoAI; Urban Data Science`。
 
 成员卡片上，研究领域和外链合起来最多两行，成果标签最多两行，超出的部分会被截掉。卡片每一部分对应哪个字段、好坏例子，见 [CONTRIBUTING.md 的「成员卡片规范」](../CONTRIBUTING.md#成员卡片规范)。
 
