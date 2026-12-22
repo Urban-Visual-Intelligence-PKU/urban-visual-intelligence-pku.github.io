@@ -42,7 +42,7 @@ role: phd               # pi | postdoc | phd | master | undergrad | alumni
 since: 2024             # 入学或入组年份，选填
 # until: 2028           # 毕业年份，毕业后再填，同时把 role 改成 alumni
 interests:               # 显示在成员卡片上，长度要求见下方「成员卡片规范」
-  en: Multimodal LLMs for remote sensing
+  en: Multimodal LLMs for Remote Sensing; GeoAI
   zh: 面向遥感的多模态大模型
 # bio:                  # 个人简介，选填，同样是 en/zh；支持 Markdown（见下方「个人简介」）
 # bioShort:             # 手机端简介，选填，同样是 en/zh；填了以后手机上用它代替 bio（见下方「个人简介」）
