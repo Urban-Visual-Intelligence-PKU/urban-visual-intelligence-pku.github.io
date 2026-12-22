@@ -4,7 +4,7 @@ name:
 role: phd
 enrollmentYear: 2027
 interests:
-  en: Remote sensing image understanding; urban multimodal perception; geospatial agents
+  en: Remote Sensing Image Understanding; Urban Multimodal Perception; Geospatial Agents
   zh: 遥感影像理解；城市多模态感知；地理空间智能体
 avatar: ./avatars/man-yang.jpg
 email: man_yang@whu.edu.cn

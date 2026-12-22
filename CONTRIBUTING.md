@@ -41,8 +41,8 @@ name:
 role: phd               # pi | postdoc | phd | master | undergrad | alumni
 since: 2024             # 入学或入组年份，选填
 # until: 2028           # 毕业年份，毕业后再填，同时把 role 改成 alumni
-interests:               # 显示在成员卡片上，长度要求见下方「成员卡片规范」
-  en: Multimodal LLMs for remote sensing
+interests:               # 显示在成员卡片上，写法和长度要求见下方「成员卡片规范」
+  en: Multimodal LLMs for Remote Sensing
   zh: 面向遥感的多模态大模型
 # bio:                  # 个人简介，选填，同样是 en/zh；支持 Markdown（见下方「个人简介」）
 # bioShort:             # 手机端简介，选填，同样是 en/zh；填了以后手机上用它代替 bio（见下方「个人简介」）
@@ -147,11 +147,13 @@ interests 一行放得下时，links 单独放在第 2 行；interests 太长会
 
 **研究领域和外链合起来最多 2 行**，超出的部分会被截掉。研究领域写关键词即可，完整介绍写在 `bio` 里（显示在个人页）。
 
+**研究领域的英文写法**：每个单词首字母大写（and、for、of 等虚词小写，GeoAI、LLMs 等专名保持原样），不同领域之间用分号 `; ` 隔开，不用逗号。例如 `GeoAI; Urban Data Science; Urban Perception and Spatial Reasoning`。
+
 | | 例子 | 结果 |
 | --- | --- | --- |
 | ✅ | `zh: 面向遥感的多模态大模型；文生图与视频生成` | 研究领域一行，「GitHub ↗」在第二行 |
-| ✅ | `en: MLLM RS, t2i and t2v generation` | 一行放下，外链在第二行完整显示 |
-| ❌ | `en: Multimodal large language models for remote sensing; text-to-image and video generation` | 独占两行，GitHub 链接被截掉 |
+| ✅ | `en: MLLMs for RS; T2I and T2V Generation` | 一行放下，外链在第二行完整显示 |
+| ❌ | `en: Multimodal Large Language Models for Remote Sensing; Text-to-Image and Video Generation` | 独占两行，GitHub 链接被截掉 |
 
 写完后用 `npm run dev` 打开首页看一下自己的卡片，确认外链没有被截掉。
 
