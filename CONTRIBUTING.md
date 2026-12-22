@@ -147,7 +147,7 @@ interests 一行放得下时，links 单独放在第 2 行；interests 太长会
 
 **研究领域和外链合起来最多 2 行**，超出的部分会被截掉。研究领域写关键词即可，完整介绍写在 `bio` 里（显示在个人页）。
 
-**研究领域的英文写法**：每个单词首字母大写（and、for、of 等虚词小写，GeoAI、LLMs 等专名保持原样），不同领域之间用分号 `; ` 隔开，不用逗号。例如 `GeoAI; Urban Data Science; Urban Perception and Spatial Reasoning`。
+**研究领域的英文写法**：每个单词首字母大写（and、for、of 等虚词小写，GeoAI、LLMs 等专名保持原样），不同领域之间用分号 `; ` 隔开，不用逗号。例如 `GeoAI; Urban Data Science; Urban Perception and Spatial Reasoning`。中文同样用分号 `；` 隔开，不用顿号。
 
 | | 例子 | 结果 |
 | --- | --- | --- |
