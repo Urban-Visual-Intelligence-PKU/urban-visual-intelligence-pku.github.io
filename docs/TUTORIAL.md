@@ -60,6 +60,7 @@ claude   # 或 codex
     #     2. 无人机视频理解
     # bioShort:             # 选填，手机端简介，同样是 en/zh；填了以后手机上用它代替 bio
     # portrait / motto / cv # 选填，个人页的竖版照片、座右铭和履历栏目，见下方「写个人简介」
+    # honorific / now       # 选填，离开课题组后（role: alumni）用：称谓 dr | prof，以及目前的单位和职位（en/zh）
     # noindex: true         # 选填，设为 true 时个人页不进搜索引擎和 sitemap
     avatar: ./avatars/ruizhe-ou.jpg   # 没有头像就删掉这一行
     links:
@@ -71,7 +72,7 @@ claude   # 或 codex
 5. 上传头像：切换到刚建的分支，进入 `src/content/people/avatars/`，点 **Add file → Upload files**，上传 `ruizhe-ou.jpg`，提交到同一个分支。头像要求：接近正方形，至少 400×400 像素，小于 2 MB，文件名与 `avatar` 一致。
 6. 点 **Create pull request**，标题写「添加成员：Ruizhe Ou」。
 
-研究领域的英文每个单词首字母大写（and、for、of 等虚词小写），不同领域之间用分号 `; ` 隔开，例如 `GeoAI; Urban Data Science`；中文用 `；` 隔开，不用顿号。
+研究领域的英文每个单词首字母大写（and、for、of 等虚词小写），不同领域之间用分号 `; ` 隔开，例如 `GeoAI; Urban Data Science`；中文用 `；` 隔开，不用顿号。中英文都要填，中文不夹英文词：Agent 写「智能体」，LLM 写「大语言模型」，GeoAI 写「地理空间人工智能」；GIS 这类通用缩写可以保留。
 
 成员卡片上，研究领域和外链合起来最多两行，成果标签最多两行，超出的部分会被截掉。卡片每一部分对应哪个字段、好坏例子，见 [CONTRIBUTING.md 的「成员卡片规范」](../CONTRIBUTING.md#成员卡片规范)。
 
@@ -272,7 +273,7 @@ cv:
 
 ## Basic member roster and entry year
 
-`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow or PhD alumni. Existing profiles and links should be preserved when updating the roster.
+`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow. Existing profiles and links should be preserved when updating the roster.
 
 ## 成果收录与展示
 

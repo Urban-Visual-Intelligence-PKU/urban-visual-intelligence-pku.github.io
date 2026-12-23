@@ -2,10 +2,11 @@
 import Base from '../../../layouts/Base.astro';
 import { Image } from 'astro:assets';
 import Avatar from '../../../components/Avatar.astro';
+import PersonName from '../../../components/PersonName.astro';
 import ProjectRow from '../../../components/ProjectRow.astro';
 import { getLang, href, pick, useT, type Localized, type UIKey } from '../../../i18n';
 import { markdown } from '../../../lib/markdown';
-import { altName as getAltName, getPeople, getAllProjects, getThemes, projectsOf, years } from '../../../lib/data';
+import { altName as getAltName, getPeople, getAllProjects, getThemes, positionOf, projectsOf, years } from '../../../lib/data';
 
 export async function getStaticPaths() {
   const people = await getPeople();
@@ -40,11 +41,10 @@ const period = (p: Localized | string | undefined) => (typeof p === 'string' ? p
       }
       <div class="txt">
         <p class="eyebrow">{t(`member.${d.role}`)}{years(person, lang) && ` · ${years(person, lang)}`}</p>
-        <h1>{pick(d.name, lang)}{altName && <small>{altName}</small>}</h1>
-        {d.title && <p class="title">{pick(d.title, lang)}</p>}
+        <h1><PersonName person={person} lang={lang} />{altName && <small>{altName}</small>}</h1>
+        {(d.title || d.now) && <p class="title">{positionOf(person, lang)}</p>}
         {d.motto && <p class="motto">{pick(d.motto, lang)}</p>}
         <p class="int">{pick(d.interests, lang)}</p>
-        {d.role === 'alumni' && d.now && <p class="int">{t('people.now')}: {pick(d.now, lang)}</p>}
         {d.bio && <div class:list={['bio prose', { 'wide-only': d.bioShort }]} set:html={markdown(pick(d.bio, lang))} />}
         {d.bioShort && <div class:list={['bio prose', { 'phone-only': d.bio }]} set:html={markdown(pick(d.bioShort, lang))} />}
         <div class="link-row">

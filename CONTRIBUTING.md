@@ -47,7 +47,8 @@ interests:               # 显示在成员卡片上，写法和长度要求见�
 # bio:                  # 个人简介，选填，同样是 en/zh；支持 Markdown（见下方「个人简介」）
 # bioShort:             # 手机端简介，选填，同样是 en/zh；填了以后手机上用它代替 bio（见下方「个人简介」）
 # portrait / motto / cv # 个人页的竖版照片、座右铭和履历栏目，选填（见下方「个人页的更多内容」）
-# now:                  # 已毕业成员的去向，选填，同样是 en/zh
+# honorific: dr         # 过往成员的称谓，选填，dr | prof；中文显示为姓名后的「博士 / 教授」，英文显示为姓名前的 Dr. / Prof.
+# now:                  # 过往成员（role: alumni）目前的单位和职位，选填，同样是 en/zh；显示在姓名下方，代替 title
 avatar: ./avatars/ruizhe-ou.jpg   # 选填；不填会显示姓名首字母
 # email: name@pku.edu.cn         # 选填，正常写 @
 # noindex: true                   # 选填，设为 true 时个人页不进搜索引擎和 sitemap
@@ -142,11 +143,11 @@ interests 一行放得下时，links 单独放在第 2 行；interests 太长会
 | 部分 | 来自 | 规则 |
 | --- | --- | --- |
 | 头像 | 成员文件的 `avatar` | 显示为圆角方形，裁成正方形，人脸放在画面中上部 |
-| 姓名 | `name.en` / `name.zh` / `nickname` | 中文页：`name.zh` 后面跟 `nickname`（没填就跟 `name.en`）；英文页：`name.en` 后面跟 `nickname`（没填就只显示 `name.en`）；只有一行 |
-| 年份 | `since` / `until` | 显示为 `2024–` 或 `2020–2024`；已毕业成员还会显示 `now` |
+| 姓名 | `name.en` / `name.zh` / `nickname` | 中文页：`name.zh` 后面跟 `nickname`（没填就跟 `name.en`）；英文页：`name.en` 后面跟 `nickname`（没填就只显示 `name.en`）；过往成员填了 `honorific` 会带上称谓（康雨豪 教授 / Prof. Yuhao Kang）；只有一行 |
+| 年份 | `since` / `until` | 显示为 `2024–` 或 `2020–2024`；过往成员在这一行显示 `now`（目前的单位和职位） |
 | 研究领域 + 外链 | `interests` + `links` | 第 1 行研究领域，第 2 行外链；研究领域太长会占用第 2 行，排在最后的外链最先被挤掉 |
 
-**研究领域和外链合起来最多 2 行**，超出的部分会被截掉。研究领域写关键词即可，完整介绍写在 `bio` 里（显示在个人页）。
+**研究领域和外链合起来最多 2 行**，超出的部分会被截掉。研究领域中英文都要填，中文里不夹英文词（Agent 写「智能体」，GeoAI 写「地理空间人工智能」；GIS 这类通用缩写可以保留）。研究领域写关键词即可，完整介绍写在 `bio` 里（显示在个人页）。
 
 **研究领域的英文写法**：每个单词首字母大写（and、for、of 等虚词小写，GeoAI、LLMs 等专名保持原样），不同领域之间用分号 `; ` 隔开，不用逗号。例如 `GeoAI; Urban Data Science; Urban Perception and Spatial Reasoning`。中文同样用分号 `；` 隔开，不用顿号。
 
@@ -271,7 +272,7 @@ npm run build      # 完整构建一次，确认没有报错
 
 ## Basic member roster and entry year
 
-`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow or PhD alumni. Existing profiles and links should be preserved when updating the roster.
+`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow. Existing profiles and links should be preserved when updating the roster.
 
 ## 成果收录与展示
 

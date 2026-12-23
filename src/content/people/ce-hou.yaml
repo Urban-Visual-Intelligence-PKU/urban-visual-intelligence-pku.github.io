@@ -2,9 +2,10 @@ name:
   en: Ce Hou
   zh: 侯策
 role: alumni
+honorific: dr
 title:
-  en: PhD (alumnus)
-  zh: 博士（已毕业）
+  en: PhD, The Hong Kong University of Science and Technology
+  zh: 香港科技大学博士
 avatar: ./avatars/ce-hou.jpg
 links:
   scholar: https://scholar.google.com/citations?user=8SC_Vj4AAAAJ

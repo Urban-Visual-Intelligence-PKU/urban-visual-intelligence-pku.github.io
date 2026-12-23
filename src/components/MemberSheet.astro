@@ -1,9 +1,10 @@
 ---
 // What a phone shows when a member is tapped on the home page: the person page in short.
 import Avatar from './Avatar.astro';
+import PersonName from './PersonName.astro';
 import Sheet from './Sheet.astro';
 import { href, pick, useT, type Lang, type UIKey } from '../i18n';
-import { altName as getAltName, isLabProject, projectsOf, years, type Person, type Project } from '../lib/data';
+import { altName as getAltName, isLabProject, positionOf, projectsOf, years, type Person, type Project } from '../lib/data';
 import { markdown } from '../lib/markdown';
 
 interface Props {
@@ -20,9 +21,8 @@ const bio = d.bioShort ?? d.bio;
 const links = Object.entries(d.links).filter(([, url]) => url) as [string, string][];
 const mine = projectsOf(person.id, projects);
 const sub = [
-  pick(d.title, lang) || t(`member.${d.role}`),
+  positionOf(person, lang),
   years(person, lang),
-  d.role === 'alumni' && d.now && `${t('people.now')}: ${pick(d.now, lang)}`,
 ].filter(Boolean).join(' · ');
 ---
 
@@ -30,7 +30,7 @@ const sub = [
   <div class="id" slot="head">
     <Avatar person={person} size={76} square />
     <div>
-      <h2>{name}{altName && <small>{altName}</small>}</h2>
+      <h2><PersonName person={person} lang={lang} />{altName && <small>{altName}</small>}</h2>
       <p class="sub">{sub}</p>
     </div>
   </div>

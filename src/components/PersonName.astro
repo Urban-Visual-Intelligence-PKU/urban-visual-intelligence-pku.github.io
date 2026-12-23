@@ -1,0 +1,15 @@
+---
+// A person's name with their honorific: 康雨豪 教授 in Chinese, Prof. Yuhao Kang in English.
+import { pick, useT, type Lang } from '../i18n';
+import type { Person } from '../lib/data';
+
+interface Props {
+  person: Person;
+  lang: Lang;
+}
+const { person, lang } = Astro.props;
+const { name, honorific } = person.data;
+const title = honorific && useT(lang)(`honorific.${honorific}`);
+---
+
+{title && lang === 'en' && <span class="hon">{title}{' '}</span>}{pick(name, lang)}{title && lang === 'zh' && <span class="hon">{' '}{title}</span>}

@@ -6,7 +6,7 @@ role: assistant
 enrollmentYear: 2026
 interests:
   en: Urban Landscape Monitoring & Mapping; GeoAI for Landscape Optimization; Urban Ecology
-  zh: 城市景观动态监测与制图；GeoAI for 景观调控与优化；城市生态
+  zh: 城市景观动态监测与制图；面向景观调控与优化的地理空间人工智能；城市生态
 bio:
   en: Dynamic monitoring and mapping of urban landscapes, and GeoAI for landscape regulation and optimization.
   zh: 城市景观动态监测与制图，GeoAI for 景观调控与景观优化。

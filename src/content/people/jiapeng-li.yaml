@@ -5,7 +5,7 @@ role: phd
 enrollmentYear: 2025
 interests:
   en: Multimodal LLMs; Agentic RL
-  zh: 多模态大模型；Agentic RL
+  zh: 多模态大模型；智能体强化学习
 email: jpli25@stu.pku.edu.cn
 avatar: ./avatars/jiapeng-li.jpg
 links:

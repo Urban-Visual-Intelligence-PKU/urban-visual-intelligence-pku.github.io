@@ -1,7 +1,8 @@
 ---
 import Avatar from './Avatar.astro';
+import PersonName from './PersonName.astro';
 import { href, pick, useT, type Lang, type UIKey } from '../i18n';
-import { altName as getAltName, years, type Person } from '../lib/data';
+import { altName as getAltName, positionOf, years, type Person } from '../lib/data';
 
 interface Props {
   person: Person;
@@ -10,7 +11,6 @@ interface Props {
 const { person, lang } = Astro.props;
 const t = useT(lang);
 const d = person.data;
-const name = pick(d.name, lang);
 const altName = getAltName(person, lang);
 const page = href(lang, `/team/${person.id}/`);
 const links = Object.entries(d.links).filter(([, url]) => url) as [string, string][];
@@ -21,8 +21,8 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
   <div class="top">
     <Avatar person={person} size={56} square res={204} />
     <div class="who">
-      <a class="nm" href={page} data-sheet={`member-${person.id}`}><b>{name}</b>{altName && <span class="alt">{altName}</span>}</a>
-      <span class="yr">{pick(d.title, lang) || t(`member.${d.role}`)}{years(person, lang) && ` · ${years(person, lang)}`}{d.role === 'alumni' && d.now && ` · ${t('people.now')}: ${pick(d.now, lang)}`}</span>
+      <a class="nm" href={page} data-sheet={`member-${person.id}`}><b><PersonName person={person} lang={lang} /></b>{altName && <span class="alt">{altName}</span>}</a>
+      <span class="yr">{positionOf(person, lang)}{years(person, lang) && ` · ${years(person, lang)}`}</span>
     </div>
   </div>
   {/* Line 1: interests. Line 2: links. Interests that wrap continue onto line 2 and the links follow them there. */}
@@ -89,13 +89,14 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
   .person:hover .go { color: var(--accent); opacity: 1; transform: translate(2px, -2px); }
   .top { display: flex; gap: 12px; align-items: center; min-width: 0; height: 56px; flex: none; padding-right: 14px; }
   .top > :global(*:first-child) { flex: none; }
-  .who { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-  .nm { text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .who { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .nm { line-height: 1.25; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .nm::after { content: ''; position: absolute; inset: 0; z-index: 1; }
   .person:hover .nm b { color: var(--accent); }
   b { font-size: 18px; font-weight: 600; }
   .alt { font-size: 15px; color: var(--muted); margin-left: 8px; }
-  .yr { font-size: 13px; color: var(--muted); }
+  /* Tight enough that a long position can take two lines beside the photo. */
+  .yr { font-size: 13px; line-height: 1.25; color: var(--muted); }
   .yr:empty { display: none; }
   .int {
     flex: none;
@@ -120,7 +121,7 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
   /* Phones: photo and name only; the rest is in the member sheet. */
   @media (max-width: 640px) {
     .person { height: auto; padding: 0; border: 0; background: transparent; overflow: visible; }
-    .go, .int, .alt, .yr { display: none; }
+    .go, .int, .alt, .yr, .nm :global(.hon) { display: none; }
     .top { flex-direction: column; gap: 5px; height: auto; padding: 0; }
     .top > :global(.av) { width: 100% !important; max-width: 68px; height: auto !important; aspect-ratio: 1; font-size: 21px !important; }
     .who { max-width: 100%; text-align: center; }
