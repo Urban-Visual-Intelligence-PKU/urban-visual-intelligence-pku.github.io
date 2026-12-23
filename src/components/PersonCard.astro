@@ -16,11 +16,12 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
 ---
 
 <article class="person">
+  <a class="hit" href={page} data-sheet={`member-${person.id}`} aria-label={pick(d.name, lang)}></a>
   <span class="go" aria-hidden="true">↗</span>
   <div class="top">
     <Avatar person={person} size={56} square res={204} />
     <div class="who">
-      <a class="nm" href={page} data-sheet={`member-${person.id}`}><b>{pick(d.name, lang)}</b>{altName && <span class="alt">{altName}</span>}</a>
+      <span class="nm"><b>{pick(d.name, lang)}</b>{altName && <span class="alt">{altName}</span>}</span>
       <span class="yr">{positionOf(person, lang)}{years(person, lang) && ` · ${years(person, lang)}`}</span>
     </div>
   </div>
@@ -56,8 +57,8 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
 
 <style>
   /* Fixed card size: every block has a fixed height, so cards line up in the grid.
-     The whole card links to the person page (the name link is stretched over it);
-     the external links sit above that layer. */
+     The whole card links to the person page (`.hit` is stretched over it); the name, which is plain text
+     so that it can be selected and copied, and the external links sit above that layer. */
   .person {
     --line-h: 21px;
     position: relative;
@@ -89,8 +90,9 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
   .top { display: flex; gap: 12px; align-items: center; min-width: 0; height: 56px; flex: none; padding-right: 14px; }
   .top > :global(*:first-child) { flex: none; }
   .who { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-  .nm { line-height: 1.25; text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .nm::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+  .hit { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+  .hit:focus-visible { outline-offset: -2px; }
+  .nm { position: relative; z-index: 2; align-self: flex-start; max-width: 100%; cursor: text; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .person:hover .nm b { color: var(--accent); }
   b { font-size: 18px; font-weight: 600; }
   .alt { font-size: 15px; color: var(--muted); margin-left: 8px; }
@@ -124,7 +126,8 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
     .top { flex-direction: column; gap: 5px; height: auto; padding: 0; }
     .top > :global(.av) { width: 100% !important; max-width: 68px; height: auto !important; aspect-ratio: 1; font-size: 21px !important; }
     .who { max-width: 100%; text-align: center; }
-    .nm { white-space: normal; line-height: 1.4; }
+    /* The name is part of the tap target here. */
+    .nm { z-index: auto; align-self: auto; white-space: normal; line-height: 1.4; }
     b { font-size: 14px; font-weight: 400; }
     .nm:lang(en) { line-height: 1.25; }
     b:lang(en) { font-size: 12.5px; }

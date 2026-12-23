@@ -146,12 +146,13 @@ const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padS
       {
         pi && (
           <article class="pi">
+            <a class="hit" href={href(lang, `/team/${pi.id}/`)} data-sheet={`member-${pi.id}`} aria-label={pick(pi.data.name, lang)}></a>
             <span class="go" aria-hidden="true">↗</span>
             {pi.data.avatar && <Image src={pi.data.avatar} alt={pick(pi.data.name, lang)} width={400} />}
             <div class="pi-body">
               <p class="eyebrow">{t('role.pi')}</p>
               <h3>
-                <a class="nm" href={href(lang, `/team/${pi.id}/`)} data-sheet={`member-${pi.id}`}>{pick(pi.data.name, lang)}</a>
+                <span class="nm">{pick(pi.data.name, lang)}</span>
                 {altName(pi, lang) && <small>{altName(pi, lang)}</small>}
               </h3>
               {pi.data.title && <p class="role">{positionOf(pi, lang)}</p>}
@@ -851,8 +852,8 @@ const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padS
     border: 1px solid var(--line);
     border-radius: var(--radius);
     margin-bottom: 36px;
-    /* The whole card links to the PI's page, like the member cards: the name link is
-       stretched over it; the email and external links sit above that layer. */
+    /* The whole card links to the PI's page, like the member cards: `.hit` is stretched
+       over it; the name (plain, selectable text), email and external links sit above that layer. */
     position: relative;
     transition: border-color 0.15s;
   }
@@ -869,12 +870,12 @@ const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padS
     pointer-events: none;
   }
   .pi:hover .go { color: var(--accent); opacity: 1; transform: translate(2px, -2px); }
-  .pi .nm::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+  .pi .hit { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
   .pi:hover .nm { color: var(--accent); }
-  .pi .mail, .pi .link-row a { position: relative; z-index: 2; }
+  .pi .nm, .pi h3 small, .pi .mail, .pi .link-row a { position: relative; z-index: 2; }
+  .pi .nm, .pi h3 small { cursor: text; }
   .pi :global(img) { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border-radius: var(--radius); display: block; }
   .pi h3 { font-size: 28px; margin-top: 6px; }
-  .pi h3 a { text-decoration: none; }
   .pi h3 small { font-family: var(--font-body); font-size: 16px; font-weight: 400; color: var(--muted); margin-left: 10px; }
   .pi .role { color: var(--accent); font-weight: 600; font-size: 14px; margin: 6px 0 12px; }
   .pi p { margin: 0 0 12px; }
@@ -997,6 +998,7 @@ const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padS
     .pi .go, .pi .prose, .pi .link-row, .pi dt, .pi .mail { display: none; }
     .pi :global(img) { border-radius: 4px; }
     .pi .eyebrow { margin: 0; font-family: var(--font-body); font-size: 12.5px; letter-spacing: 0; text-transform: none; }
+    .pi .nm, .pi h3 small { z-index: auto; }
     .pi h3 { margin-top: 4px; font-size: 23px; line-height: 1.2; }
     .pi h3 small { margin-left: 8px; font-size: 14px; letter-spacing: 0; }
     .pi .role { margin: 4px 0; font-size: 13px; line-height: 1.5; }
