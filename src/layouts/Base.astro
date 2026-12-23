@@ -10,9 +10,11 @@ interface Props {
   description?: string;
   /** Send visitors to their browser's language on arrival; off for the 404 page. */
   autoLang?: boolean;
+  /** Ask search engines not to index this page. */
+  noindex?: boolean;
 }
 
-const { lang, title, description, autoLang = true } = Astro.props;
+const { lang, title, description, autoLang = true, noindex = false } = Astro.props;
 const t = useT(lang);
 const pageTitle = title ? `${title} · ${t('site.name')}` : `${t('site.name')} · PKU`;
 const desc = description ?? t('site.description');
@@ -35,6 +37,7 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{pageTitle}</title>
     <meta name="description" content={desc} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="canonical" href={new URL(path, Astro.site)} />
     {

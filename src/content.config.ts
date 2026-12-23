@@ -82,6 +82,8 @@ const people = defineCollection({
         .partial()
         .default({}),
       order: z.number().int().default(100),
+      // Opt out of search engine indexing for this person's /team/<id>/ page (adds <meta name="robots" content="noindex"> and excludes it from the sitemap).
+      noindex: z.boolean().optional(),
     }),
 });
 

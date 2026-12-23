@@ -26,7 +26,7 @@ const cv = cvKeys.map((key) => ({ key, entries: d.cv?.[key] ?? [] })).filter((s)
 const period = (p: Localized | string | undefined) => (typeof p === 'string' ? p : pick(p, lang));
 ---
 
-<Base lang={lang} title={pick(d.name, lang)} description={pick(d.interests, lang)}>
+<Base lang={lang} title={pick(d.name, lang)} description={pick(d.interests, lang)} noindex={d.noindex}>
   <div class="wrap">
     <p class="back"><a href={`${href(lang, '/')}#team`}>← {t('nav.people')}</a></p>
     <header class="head">
