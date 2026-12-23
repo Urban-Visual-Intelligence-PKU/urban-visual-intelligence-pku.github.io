@@ -47,7 +47,6 @@ interests:               # 显示在成员卡片上，写法和长度要求见�
 # bio:                  # 个人简介，选填，同样是 en/zh；支持 Markdown（见下方「个人简介」）
 # bioShort:             # 手机端简介，选填，同样是 en/zh；填了以后手机上用它代替 bio（见下方「个人简介」）
 # portrait / motto / cv # 个人页的竖版照片、座右铭和履历栏目，选填（见下方「个人页的更多内容」）
-# honorific: dr         # 过往成员的称谓，选填，dr | prof；中文显示为姓名后的「博士 / 教授」，英文显示为姓名前的 Dr. / Prof.
 # title: direct-phd     # 比 role 更具体的称呼，选填，只能选 pku-assistant-professor | boya-postdoc | direct-phd
 # now:                  # 过往成员（role: alumni）目前的职位和单位，选填；显示在姓名下方，代替 title
 #   position: postdoc   # 只能选 professor | associate-professor | assistant-professor | research-fellow | postdoc | phd
@@ -146,7 +145,7 @@ interests 一行放得下时，links 单独放在第 2 行；interests 太长会
 | 部分 | 来自 | 规则 |
 | --- | --- | --- |
 | 头像 | 成员文件的 `avatar` | 显示为圆角方形，裁成正方形，人脸放在画面中上部 |
-| 姓名 | `name.en` / `name.zh` / `nickname` | 中文页：`name.zh` 后面跟 `nickname`（没填就跟 `name.en`）；英文页：`name.en` 后面跟 `nickname`（没填就只显示 `name.en`）；过往成员填了 `honorific` 会带上称谓（康雨豪 教授 / Prof. Yuhao Kang）；只有一行 |
+| 姓名 | `name.en` / `name.zh` / `nickname` | 中文页：`name.zh` 后面跟 `nickname`（没填就跟 `name.en`）；英文页：`name.en` 后面跟 `nickname`（没填就只显示 `name.en`）；只有一行 |
 | 年份 | `since` / `until` | 显示为 `2024–` 或 `2020–2024`；过往成员在这一行显示 `now`（目前的单位和职位） |
 | 研究领域 + 外链 | `interests` + `links` | 第 1 行研究领域，第 2 行外链；研究领域太长会占用第 2 行，排在最后的外链最先被挤掉 |
 
@@ -275,7 +274,7 @@ npm run build      # 完整构建一次，确认没有报错
 
 ## 固定选项与自由填写
 
-能列举的字段只能从固定选项里选，中英文由网站统一显示：`role`、`title`、`honorific`、`now.position`、`type`、`theme`。没有合适的选项时，在 `src/lib/positions.ts` 加一项，并在 `src/i18n/index.ts` 写好中英文，不要改成自由文本。只有本人自己写的内容（研究领域、简介、座右铭、履历）和正式记录里的内容（论文标题、作者、期刊会议、单位名称）可以自由填写。
+能列举的字段只能从固定选项里选，中英文由网站统一显示：`role`、`title`、`now.position`、`type`、`theme`。没有合适的选项时，在 `src/lib/positions.ts` 加一项，并在 `src/i18n/index.ts` 写好中英文，不要改成自由文本。只有本人自己写的内容（研究领域、简介、座右铭、履历）和正式记录里的内容（论文标题、作者、期刊会议、单位名称）可以自由填写。
 
 ## Basic member roster and entry year
 

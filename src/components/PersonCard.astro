@@ -1,6 +1,5 @@
 ---
 import Avatar from './Avatar.astro';
-import PersonName from './PersonName.astro';
 import { href, pick, useT, type Lang, type UIKey } from '../i18n';
 import { altName as getAltName, positionOf, years, type Person } from '../lib/data';
 
@@ -21,7 +20,7 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
   <div class="top">
     <Avatar person={person} size={56} square res={204} />
     <div class="who">
-      <a class="nm" href={page} data-sheet={`member-${person.id}`}><b><PersonName person={person} lang={lang} /></b>{altName && <span class="alt">{altName}</span>}</a>
+      <a class="nm" href={page} data-sheet={`member-${person.id}`}><b>{pick(d.name, lang)}</b>{altName && <span class="alt">{altName}</span>}</a>
       <span class="yr">{positionOf(person, lang)}{years(person, lang) && ` · ${years(person, lang)}`}</span>
     </div>
   </div>
@@ -121,7 +120,7 @@ const links = Object.entries(d.links).filter(([, url]) => url) as [string, strin
   /* Phones: photo and name only; the rest is in the member sheet. */
   @media (max-width: 640px) {
     .person { height: auto; padding: 0; border: 0; background: transparent; overflow: visible; }
-    .go, .int, .alt, .yr, .nm :global(.hon) { display: none; }
+    .go, .int, .alt, .yr { display: none; }
     .top { flex-direction: column; gap: 5px; height: auto; padding: 0; }
     .top > :global(.av) { width: 100% !important; max-width: 68px; height: auto !important; aspect-ratio: 1; font-size: 21px !important; }
     .who { max-width: 100%; text-align: center; }
