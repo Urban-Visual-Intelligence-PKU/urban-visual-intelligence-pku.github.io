@@ -7,7 +7,7 @@ year: 2022
 date: "2022-03-30"
 venue: "International Journal of Geographical Information Science"
 authors: "Yuhao Kang, Kunlin Wu, Song Gao, Ignavier Ng, Jinmeng Rao, Shan Ye, Fan Zhang, Teng Fei"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     To discover repeated geographic patterns while preserving spatial contiguity in multivariate spatial data, this paper proposes Spatial Toeplitz Inverse Covariance-Based Clustering (STICC). The method defines a subregion around each geographic object as the clustering unit, constructs a Markov random field to model inter-attribute dependencies, and enforces a spatial consistency strategy encouraging adjacent objects to share cluster assignments. Evaluated across two use cases, STICC significantly outperforms baseline methods in adjusted Rand index and macro-F1 score, while join count statistics confirm well-preserved spatial contiguity for broad geospatial applications.

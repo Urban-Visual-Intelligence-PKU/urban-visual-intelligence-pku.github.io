@@ -7,7 +7,7 @@ year: 2020
 date: "2020-04-24"
 venue: "International Journal of Geographical Information Science"
 authors: "Yizhuo Li, Teng Fei, Yingjing Huang, Jun Li, Xiang Li, Fan Zhang, Yuhao Kang, Guofeng Wu"
-members: [yingjing-huang, fan-zhang]
+members: [yingjing-huang, fan-zhang, yuhao-kang]
 summary:
   en: >-
     Mapping global human emotion at uniform density is difficult because emotional samples typically lack absence data. This study proposes the "Emotional Habitat" framework, integrating a species distribution model with physical environmental factors to model global emotional distributions from an ecological perspective. Applying affective computing to facial expressions in Flickr photos, it maps the global geographic distributions of seven-dimensional emotions while identifying emotional diversity and abnormality. The results confirm the framework's effectiveness and offer new insights into human emotion–environment relationships.

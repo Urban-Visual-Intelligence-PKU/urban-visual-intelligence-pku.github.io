@@ -7,7 +7,7 @@ year: 2020
 date: "2020-05"
 venue: "Computers, Environment and Urban Systems"
 authors: "Fan Zhang, Jinyan Zu, Mingyuan Hu, Di Zhu, Yuhao Kang, Song Gao, Yi Zhang, Zhou Huang"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     To characterize urban places across different population groups and discover hidden local favorites, this study integrates social media check-in records with street-level imagery in Beijing. Check-in behaviors quantify place popularity and distinguish locals from visitors, while street view images capture physical surroundings. The framework identifies inconspicuous yet popular restaurants tucked inside Old Beijing alleys frequented by locals despite modest exteriors, alongside visually appealing yet underutilized outdoor spaces, demonstrating how multi-source geo-data informs group-specific place representation and urban design.

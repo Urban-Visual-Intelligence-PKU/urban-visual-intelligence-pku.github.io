@@ -7,7 +7,7 @@ year: 2021
 date: "2021"
 venue: "Urban Informatics"
 authors: "Song Gao, Yu Liu, Yuhao Kang, Fan Zhang"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     This chapter systematically reviews the data sources, methodologies, and applications of user-generated content (UGC) in urban informatics. Three case study genres illustrate its potential: leveraging single-sourced geotagged social media to infer demographics, mobility patterns, and place semantics across functional regions; integrating UGC with professionally generated content (PGC) for complementary strengths; and linking multi-sourced UGC to reveal urban spatial structures and human dynamics. It also discusses AI-driven sentiment analysis of geotagged texts and photos to examine human-environment emotional linkages and outlines future research directions.

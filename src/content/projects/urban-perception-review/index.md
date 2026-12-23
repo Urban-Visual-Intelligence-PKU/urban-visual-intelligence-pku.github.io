@@ -8,7 +8,7 @@ year: 2024
 date: 2024-06-21
 venue: Cities
 authors: Koichi Ito, Yuhao Kang, Ye Zhang, Fan Zhang, Filip Biljecki
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     This systematic review examines research on urban perception using visual data, highlighting a growing trend toward combining big data and advanced technologies such as street view imagery and deep learning. It identifies three key gaps: limited study areas, sample sizes, and attributes; low quality of subjective and visual data; and insufficient methodological rigor for inferring visual impacts on human perception. The review advocates open data and causal analysis in future work, while documenting its own efficient, replicable review-acceleration approach.

@@ -7,7 +7,7 @@ year: 2021
 date: "2021-09-30"
 venue: "Urban Remote Sensing"
 authors: "Yu Liu, Song Gao, Yihong Yuan, Fan Zhang, Chaogui Kang, Yuhao Kang, Keli Wang"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     This work focuses on social sensing methods for urban studies, highlighting how analyzing large volumes of big geo-data—such as mobile phone records, social media posts, and vehicle trajectories—creates new research opportunities for understanding cities.

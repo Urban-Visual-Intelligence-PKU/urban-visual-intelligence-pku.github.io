@@ -8,7 +8,7 @@ year: 2025
 date: 2025-01
 venue: The Innovation
 authors: Ce Hou, Fan Zhang, Yong Li, Haifeng Li, Gengchen Mai, Yuhao Kang, Ling Yao, Wenhao Yu, Yao Yao, Song Gao, Min Chen, Yu Liu
-members: [ce-hou, fan-zhang, yong-li]
+members: [ce-hou, fan-zhang, yong-li, yuhao-kang]
 summary:
   en: >-
     This perspective examines how large language models (LLMs), equipped with emergent commonsense and worldviews, are transforming next-generation urban sensing and the study of urban mechanisms. It highlights key directions including human–LLM knowledge transfer, urban mechanism awareness, and automated decision-making enabled by LLM agents for more comprehensive and efficient understanding of urban dynamics. Meanwhile, the paper identifies critical challenges in multimodal data utilization, spatiotemporal cognition, cultural adaptability, and privacy preservation that must be addressed for responsible, sustainable urban development.

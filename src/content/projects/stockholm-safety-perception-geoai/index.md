@@ -7,7 +7,7 @@ year: 2023
 date: "2023-08"
 venue: "Landscape and Urban Planning"
 authors: "Yuhao Kang, Jonatan Abraham, Vania Ceccato, Fábio Duarte, Song Gao, Lukas Ljungqvist, Fan Zhang, Per Näsman, Carlo Ratti"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     Focusing on Stockholm, Sweden, this study examines disparities between neighborhood residents' perceived safety and broader citywide perceptions that also capture views of unfamiliar areas. The authors develop a geospatial artificial intelligence (GeoAI) approach combining street view imagery with ratings from recruited locals to estimate citywide safety perceptions. By comparing and modeling these GeoAI estimates against traditional neighborhood resident surveys, the work investigates the relationship and differences between both safety measures.

@@ -7,7 +7,7 @@ year: 2021
 date: "2021-11"
 venue: "Cities"
 authors: "Yuhao Kang, Fan Zhang, Song Gao, Wenzhe Peng, Carlo Ratti"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     Evaluating human settlement value solely through physical housing and locational attributes overlooks how people experience and use urban spaces. Addressing this gap from a place perspective, this study establishes a conceptual framework and introduces a place-oriented hedonic pricing model (P-HPM) that augments traditional hedonic models with human mobility dynamics and place perceptions. Using factor analysis to extract concise mobility and perception components, the model is empirically examined with large-scale housing transaction, property, and amenity datasets from Boston and Los Angeles.

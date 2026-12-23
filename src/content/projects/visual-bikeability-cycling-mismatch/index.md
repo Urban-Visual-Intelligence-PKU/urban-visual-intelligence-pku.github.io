@@ -7,7 +7,7 @@ year: 2026
 date: "2026-03"
 venue: "Transactions in Urban Data, Science, and Technology"
 authors: "Ce Hou, Chen Zhong, Huanfa Chen, Yuhao Kang, Shiqi Wang, Yikang Wang, Fan Zhang"
-members: [ce-hou, fan-zhang]
+members: [ce-hou, fan-zhang, yuhao-kang]
 summary:
   en: >-
     To evaluate how urban visual environments shape cycling activity, this study proposes a Visual Bikeability Score (VBS) by modeling street-view semantic elements against observed cycling volumes across routine and non-routine roads during peak periods. Using Random Forest and SHAP analyses, we classify roads into “forgotten,” “matchable,” and “over-cycling” categories and uncover socioeconomic drivers of environment–behavior mismatches. Results highlight the importance of appealing landscapes and show routine routes align with work-related factors while non-routine routes correlate with sociodemographic characteristics, informing targeted bikeability improvements.
