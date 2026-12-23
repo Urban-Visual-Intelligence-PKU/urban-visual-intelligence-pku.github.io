@@ -60,7 +60,7 @@ claude   # 或 codex
     #     2. 无人机视频理解
     # bioShort:             # 选填，手机端简介，同样是 en/zh；填了以后手机上用它代替 bio
     # portrait / motto / cv # 选填，个人页的竖版照片、座右铭和履历栏目，见下方「写个人简介」
-    # honorific / now       # 选填，离开课题组后（role: alumni）用：称谓 dr | prof，以及目前的职位（固定选项）和单位（en/zh），写法见 CONTRIBUTING.md
+    # now:                  # 选填，离开课题组后（role: alumni）用：目前的职位（固定选项）和单位（en/zh），写法见 CONTRIBUTING.md
     # noindex: true         # 选填，设为 true 时个人页不进搜索引擎和 sitemap
     avatar: ./avatars/ruizhe-ou.jpg   # 没有头像就删掉这一行
     links:

@@ -1,7 +1,6 @@
 ---
 // What a phone shows when a member is tapped on the home page: the person page in short.
 import Avatar from './Avatar.astro';
-import PersonName from './PersonName.astro';
 import Sheet from './Sheet.astro';
 import { href, pick, useT, type Lang, type UIKey } from '../i18n';
 import { altName as getAltName, isLabProject, positionOf, projectsOf, years, type Person, type Project } from '../lib/data';
@@ -30,7 +29,7 @@ const sub = [
   <div class="id" slot="head">
     <Avatar person={person} size={76} square />
     <div>
-      <h2><PersonName person={person} lang={lang} />{altName && <small>{altName}</small>}</h2>
+      <h2>{name}{altName && <small>{altName}</small>}</h2>
       <p class="sub">{sub}</p>
     </div>
   </div>
