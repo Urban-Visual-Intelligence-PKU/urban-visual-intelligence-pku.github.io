@@ -5,4 +5,5 @@ role: phd
 enrollmentYear: 2025
 interests:
   en: Frontier MLLMs; Agent; GeoAI
+  zh: 前沿多模态大模型；智能体；地理空间人工智能
 avatar: ./avatars/ling-dai.jpg
