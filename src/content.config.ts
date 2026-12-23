@@ -1,8 +1,11 @@
 import { defineCollection, reference } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { positions, titles } from './lib/positions';
 
-// Every user-facing text field is { en, zh }. `en` is required; `zh` falls back to `en` when missing.
+// Rule: a field whose values can be listed is a z.enum, with the wording of each value in src/i18n/index.ts.
+// Free text is only for what a person writes themselves or what a published record states.
+// Every free-text field is { en, zh }. `en` is required; `zh` falls back to `en` when missing.
 const localized = z.object({
   en: z.string().min(1),
   zh: z.string().min(1).optional(),
@@ -43,7 +46,8 @@ const people = defineCollection({
       role: z.enum(['pi', 'postdoc', 'phd', 'master', 'undergrad', 'assistant', 'alumni']),
       since: z.number().int().min(2000).max(2100).optional(),
       until: z.number().int().min(2000).max(2100).optional(),
-      title: localized.optional(),
+      // A more specific title than the role; the wording comes from i18n.
+      title: z.enum(titles).optional(),
       enrollmentYear: z.number().int().min(2000).max(2100).optional(),
       interests: localized.optional(),
       // Short introduction, written in Markdown (paragraphs, **bold**, links, - / 1. lists). Shown under the
@@ -51,8 +55,8 @@ const people = defineCollection({
       bio: localized.optional(),
       // Shorter introduction for phones, shown there instead of `bio`. Falls back to `bio` when missing.
       bioShort: localized.optional(),
-      // For past members (role `alumni`): current position and employer, shown in place of `title`.
-      now: localized.optional(),
+      // For past members (role `alumni`): position (a fixed choice) and institution, shown in place of `title`.
+      now: z.strictObject({ position: z.enum(positions), org: localized }).optional(),
       avatar: image().optional(),
       // Optional upright photo for the person page, shown as a 4:5 portrait in place of the round avatar. Cards keep `avatar`.
       portrait: image().optional(),

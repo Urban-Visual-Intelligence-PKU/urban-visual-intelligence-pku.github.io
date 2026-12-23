@@ -5,8 +5,10 @@ nickname: Ivan Wang
 role: alumni
 honorific: dr
 now:
-  en: Research Fellow, National University of Singapore
-  zh: 新加坡国立大学博士后研究员
+  position: research-fellow
+  org:
+    en: National University of Singapore
+    zh: 新加坡国立大学
 interests:
   en: Geospatial Intelligence; Spatiotemporal Data Mining; Human Mobility
   zh: 地理空间智能；时空数据挖掘；人类移动性

@@ -60,7 +60,7 @@ claude   # 或 codex
     #     2. 无人机视频理解
     # bioShort:             # 选填，手机端简介，同样是 en/zh；填了以后手机上用它代替 bio
     # portrait / motto / cv # 选填，个人页的竖版照片、座右铭和履历栏目，见下方「写个人简介」
-    # honorific / now       # 选填，离开课题组后（role: alumni）用：称谓 dr | prof，以及目前的单位和职位（en/zh）
+    # honorific / now       # 选填，离开课题组后（role: alumni）用：称谓 dr | prof，以及目前的职位（固定选项）和单位（en/zh），写法见 CONTRIBUTING.md
     # noindex: true         # 选填，设为 true 时个人页不进搜索引擎和 sitemap
     avatar: ./avatars/ruizhe-ou.jpg   # 没有头像就删掉这一行
     links:
@@ -273,7 +273,7 @@ cv:
 
 ## Basic member roster and entry year
 
-`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow. Existing profiles and links should be preserved when updating the roster.
+`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use `title` for specific distinctions; it takes only `pku-assistant-professor`, `boya-postdoc` or `direct-phd`. Existing profiles and links should be preserved when updating the roster.
 
 ## 成果收录与展示
 
