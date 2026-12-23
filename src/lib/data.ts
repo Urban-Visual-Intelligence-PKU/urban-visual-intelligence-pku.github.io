@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import { useT, type Lang } from '../i18n';
+import { pick, useT, type Lang } from '../i18n';
 
 export type Project = CollectionEntry<'projects'>;
 export type Person = CollectionEntry<'people'>;
@@ -64,6 +64,12 @@ export function altName(p: Person, lang: Lang): string {
   const { name, nickname } = p.data;
   if (lang === 'en') return nickname ?? '';
   return name.zh ? nickname ?? name.en : '';
+}
+
+// The line under the name: a past member's current position, else the title, else the role.
+export function positionOf(p: Person, lang: Lang): string {
+  const { role, now, title } = p.data;
+  return (role === 'alumni' && pick(now, lang)) || pick(title, lang) || useT(lang)(`member.${role}`);
 }
 
 export function years(p: Person, lang: Lang): string {

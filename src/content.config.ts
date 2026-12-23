@@ -38,6 +38,8 @@ const people = defineCollection({
       name: localized,
       // Optional English name the person goes by (e.g. Riki Wang). Shown after the main name on both language pages; on English pages nothing is shown without it.
       nickname: z.string().min(1).optional(),
+      // For past members: shown with the name, as 博士 / 教授 after it in Chinese and Dr. / Prof. before it in English.
+      honorific: z.enum(['dr', 'prof']).optional(),
       role: z.enum(['pi', 'postdoc', 'phd', 'master', 'undergrad', 'assistant', 'alumni']),
       since: z.number().int().min(2000).max(2100).optional(),
       until: z.number().int().min(2000).max(2100).optional(),
@@ -49,7 +51,7 @@ const people = defineCollection({
       bio: localized.optional(),
       // Shorter introduction for phones, shown there instead of `bio`. Falls back to `bio` when missing.
       bioShort: localized.optional(),
-      // For alumni: where they are now.
+      // For past members (role `alumni`): current position and employer, shown in place of `title`.
       now: localized.optional(),
       avatar: image().optional(),
       // Optional upright photo for the person page, shown as a 4:5 portrait in place of the round avatar. Cards keep `avatar`.

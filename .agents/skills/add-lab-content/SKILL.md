@@ -39,6 +39,8 @@ Optional person-page extras, added only when the person asks for them and only f
 
 On the fixed-size member card, research interests take line 1 and links line 2; interests that run long spill onto line 2 and push the links out (links are cut first). The card shows no project chips; projects are listed on the person page. Write English interests in title case (every word capitalized except small words such as `and`, `for`, `of`; keep names like `GeoAI` and `LLMs` as they are) and separate different interests with semicolons, never commas: `GeoAI; Urban Data Science; Urban Perception and Spatial Reasoning`. In Chinese, separate them with `；`, never `、`. Put the user's wording into this format without asking. Keep interests to keywords; if the user gives a long sentence, propose a keyword version and put the full sentence in `bio`. See "成员卡片规范" in CONTRIBUTING.md.
 
+For past members (`role: alumni`, headed 过往成员 / Past members), set `honorific` (`dr` or `prof`; shown as 博士 / 教授 after the Chinese name and Dr. / Prof. before the English one) and `now` (`{ en, zh }`, current position and employer, e.g. `Research Fellow, National University of Singapore` / `新加坡国立大学博士后研究员`; shown under the name in place of `title`). Take `now` from the person or their own homepage; if it is not known, leave it out and never write 已毕业.
+
 Id = lowercase `given-family`, e.g. `ruizhe-ou`. Confirm it with the user: it appears in URLs and cannot change later.
 
 ### Project
@@ -115,7 +117,7 @@ Tell the user the PR link and that, once an admin merges it, the change goes liv
 
 ## Basic member roster and entry year
 
-`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow or PhD alumni. Existing profiles and links should be preserved when updating the roster.
+`interests` is optional for basic member records. Use `enrollmentYear` for the displayed entry year (入学年份); omit unknown years. Entry years display as a labeled year, without a date range. `since` / `until` remain legacy metadata. The `assistant` role is for research assistants. Use localized `title` for specific distinctions such as Boya Postdoctoral Fellow. Existing profiles and links should be preserved when updating the roster.
 
 ## 成果收录与展示
 

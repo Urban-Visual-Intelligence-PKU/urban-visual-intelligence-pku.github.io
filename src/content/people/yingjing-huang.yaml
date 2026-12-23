@@ -2,9 +2,10 @@ name:
   en: Yingjing Huang
   zh: 黄颖菁
 role: alumni
-title:
-  en: PhD (alumna)
-  zh: 博士（已毕业）
+honorific: dr
+now:
+  en: Postdoc, University of Vienna
+  zh: 维也纳大学博士后
 interests:
   en: Geospatial Representation Learning; Responsible GeoAI; Urban Visual AI
 avatar: ./avatars/yingjing-huang.jpg
