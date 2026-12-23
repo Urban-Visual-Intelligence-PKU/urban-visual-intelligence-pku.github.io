@@ -50,6 +50,7 @@ interests:               # 显示在成员卡片上，写法和长度要求见�
 # now:                  # 已毕业成员的去向，选填，同样是 en/zh
 avatar: ./avatars/ruizhe-ou.jpg   # 选填；不填会显示姓名首字母
 # email: name@pku.edu.cn         # 选填，正常写 @
+# noindex: true                   # 选填，设为 true 时个人页不进搜索引擎和 sitemap
 links:                  # 都是选填
   github: https://github.com/Norman-Ou
   # homepage: https://...
