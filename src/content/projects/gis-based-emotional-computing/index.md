@@ -7,7 +7,7 @@ year: 2020
 date: "2020-09-15"
 venue: "ISPRS International Journal of Geo-Information"
 authors: "Yingjing Huang, Teng Fei, Mei-Po Kwan, Yuhao Kang, Jun Li, Yizhuo Li, Xiang Li, Meng Bian"
-members: [yingjing-huang]
+members: [yingjing-huang, yuhao-kang]
 summary:
   en: >-
     Drawing on georeferenced user-generated content and affective computing, this review introduces GIS-based emotional computing to quantitatively measure the emotion layer of human–environment relationships. The framework outlines a three-step workflow: collecting georeferenced emotional and environmental data from social media and official sources, detecting emotions using AI methods including natural language processing and computer vision, and analyzing spatiotemporal patterns with GIS tools. By integrating GIScience, sociology, and computer science, it provides a standardized human-centric methodology for exploring human–environment interactions.

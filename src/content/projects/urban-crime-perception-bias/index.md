@@ -7,7 +7,7 @@ year: 2021
 date: "2021-03"
 venue: "Landscape and Urban Planning"
 authors: "Fan Zhang, Zhuangyuan Fan, Yuhao Kang, Yujie Hu, Carlo Ratti"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     To quantify mismatches between visually perceived safety and actual crime, this study infers streetscape safety scores across census block groups in Houston using Google Street View images and a pre-trained scene understanding model. By categorizing this 'perception bias' and modeling it against socioeconomic attributes, POI diversity, and hourly visitor flows, the authors uncover a paradoxical dynamic: areas with more daytime visitors are typically safer than they appear, whereas those with more nighttime visitors are more dangerous than perceived, informing urban safety management.

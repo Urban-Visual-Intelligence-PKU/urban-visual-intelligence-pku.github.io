@@ -7,7 +7,7 @@ year: 2025
 date: "2025-05-27"
 venue: "Annals of the American Association of Geographers"
 authors: "Jonatan Abraham, Yuhao Kang, Vania Ceccato, Per Näsman, Fábio Duarte, Song Gao, Lukas Ljungqvist, Fan Zhang, Carlo Ratti"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     While the built environment shapes both crime and safety perceptions, empirical evidence linking the two remains limited. Taking Stockholm, Sweden as a case study, this research derives a visually perceived safety (VPS) score by combining deep learning with local street view imagery and citizen impressions, then compares its spatial clusters against crime records. Spatial regressions controlling for sociodemographic and land-use factors reveal that various crime rates significantly predict lower VPS, although spatial mismatches between perceived safety and actual crime are widespread.

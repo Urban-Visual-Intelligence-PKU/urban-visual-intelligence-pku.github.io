@@ -7,7 +7,7 @@ year: 2020
 date: "2020"
 venue: AutoCarto
 authors: Yuhao Kang, Jinmeng Rao, Wei Wang, Bo Peng, Song Gao, Fan Zhang
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     To overcome the poor reproducibility caused by restricted datasets and specialized software in traditional cartography, this study introduces a general deep learning framework for encoding cartographic knowledge in map generalization. Focusing on building generalization, the framework streamlines customizable data generation, model training, and evaluation. By publishing two datasets via GeoServer and rendering them into map tiles, 1,500 monochrome images depicting buildings in black are constructed to support rapid and accessible deep-learning-based cartographic workflows.

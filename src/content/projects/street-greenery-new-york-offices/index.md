@@ -7,7 +7,7 @@ year: 2021
 date: "2021-10"
 venue: "Landscape and Urban Planning"
 authors: "Juncheng Yang, Helena Rong, Yuhao Kang, Fan Zhang, Andrea Chegut"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     While street-level greenery benefits urban health and residential values, its financial effect on commercial properties warrants investigation. Using Google Street View imagery, this study derives a Green View Index within a 50-meter radius of Manhattan office buildings and examines transactions from 2010 to 2017. Relative to very low greenness, low-to-high street greenery yields an 8.9%–10.5% transaction price premium and a 5.6%–7.8% rent premium. Results remain robust across park, transit, income, and building controls, highlighting the economic value of urban landscaping.

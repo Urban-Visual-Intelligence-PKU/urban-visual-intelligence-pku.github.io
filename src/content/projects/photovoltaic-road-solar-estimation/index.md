@@ -7,7 +7,7 @@ year: 2019
 date: "2019-08"
 venue: "Journal of Cleaner Production"
 authors: "Ziyu Liu, Anqi Yang, Mengyao Gao, Hong Jiang, Yuhao Kang, Fan Zhang, Teng Fei"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     To evaluate the feasibility of photovoltaic roads for supporting electric vehicles, this study proposes a framework estimating road-level solar radiation and power generation. Using Google Street View images to quantify sky obstruction alongside solar radiation modeling, traffic conditions, and weather factors, the authors generate temporal radiation maps for Boston. Results indicate that Boston's roadways can produce abundant electricity for all future electric vehicles, with main roads exhibiting superior potential and traffic exerting limited impact, validating solar roads as a viable energy supplement.

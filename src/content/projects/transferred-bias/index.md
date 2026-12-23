@@ -8,7 +8,7 @@ year: 2024
 date: 2024-10-22
 venue: Annals of the American Association of Geographers
 authors: Ce Hou, Fan Zhang, Yuhao Kang, Song Gao, Yong Li, Fábio Duarte, Sen Li
-members: [ce-hou, fan-zhang, yong-li]
+members: [ce-hou, fan-zhang, yong-li, yuhao-kang]
 summary:
   en: >-
     To holistically assess the balance between urban physical and socioeconomic environmental development, this study introduces a transfer-inference framework grounded in house prices and street view imagery. Deep learning models are first trained for individual cities to predict house prices from neighborhood visual appearance, and then applied across cities to measure transferred bias—the prediction disparity caused by mismatches between local streetscapes and external models. Results show that transferred bias effectively quantifies inter-city disparities between physical and socioeconomic environments, enabling systematic evaluation of urban developmental balance.

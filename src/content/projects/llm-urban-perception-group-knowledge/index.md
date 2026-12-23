@@ -8,7 +8,7 @@ year: 2026
 date: 2026-11-23
 venue: Cities
 authors: Ce Hou, Fan Zhang, Yuhao Kang, Zhuangyuan Fan, Sen Li
-members: [ce-hou, fan-zhang]
+members: [ce-hou, fan-zhang, yuhao-kang]
 summary:
   en: >-
     To overcome the inability of conventional vision models to capture group-specific urban perceptions, this study proposes a large language model (LLM) framework that zero-shot adapts general safety perception models to target demographics and scenarios via generated street-view descriptions and pseudo-label fine-tuning. On individual-level Stockholm data, general model accuracy declines by 19.7–25% across specific groups, whereas our fine-tuned model improves accuracy by 14.9–24%. The framework is further applied to map safety perceptions of four demographic groups across traffic accident and crime scenarios in Hong Kong.

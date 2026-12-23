@@ -8,7 +8,7 @@ year: 2024
 date: 2024-12-20
 venue: Building and Environment
 authors: Yingjing Huang, Rohit Priyadarshi Sanatani, Chang Liu, Yuhao Kang, Fan Zhang, Yu Liu, Fabio Duarte, Carlo Ratti
-members: [yingjing-huang, fan-zhang]
+members: [yingjing-huang, fan-zhang, yuhao-kang]
 summary:
   en: >-
     Comparing satellite-derived NDVI and the street-view Green View Index across ten cities, this study examines discrepancies in urban greenery measurement and traces biases to limited viewing range, single-angle views, access restrictions, and mismatched acquisition times. Using a machine-learning model to map bias risk across cities, the authors demonstrate that neither metric represents “true” greenery and that measurement choices should align with specific research tasks.

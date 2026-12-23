@@ -7,7 +7,7 @@ year: 2021
 date: "2021-12"
 venue: "Land Use Policy"
 authors: "Yuhao Kang, Fan Zhang, Wenzhe Peng, Song Gao, Jinmeng Rao, Fabio Duarte, Carlo Ratti"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     To evaluate house price appreciation potential, this study develops a data-fusion framework integrating multi-source big geo-data for over 20,000 houses in the Greater Boston Area. Deep features extracted from street view images and house photos are fused with structural, locational, accessibility, visitor, and socioeconomic attributes, then modeled via machine learning and geographically weighted regression across point and neighborhood scales. Gradient boosting reaches an R² of 0.74 at the neighborhood scale, revealing higher appreciation potential for lower-priced, smaller houses.

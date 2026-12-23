@@ -7,7 +7,7 @@ year: 2023
 date: "2023-03-15"
 venue: "Transactions in GIS"
 authors: "Yikang Wang, Yuhao Kang, Haokun Liu, Ce Hou, Bing Zhou, Shan Ye, Yuyan Liu, Jinmeng Rao, Zhenghao Pei, Xiang Ye, Song Gao"
-members: [ce-hou]
+members: [ce-hou, yuhao-kang]
 summary:
   en: >-
     This study investigates the factors shaping Chinese students' choices of overseas Geographic Information Systems/Science (GIS) graduate programs. Using 84 valid questionnaires collected through the GISphere international student community, the authors analyze applicants' spatial and demographic patterns. Five primary determinants are identified: education quality and awareness, physical, social, and political environments, improved employment prospects, personal recommendations, and the application process. These findings offer practical implications for strengthening GIS graduate program development and advancing geography and GIS education worldwide.

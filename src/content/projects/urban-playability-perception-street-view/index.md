@@ -7,7 +7,7 @@ year: 2021
 date: "2021-11"
 venue: "Computers, Environment and Urban Systems"
 authors: "Jacob Kruse, Yuhao Kang, Yu-Ning Liu, Fan Zhang, Song Gao"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     Playable urban environments foster childhood development, well-being, and sustainable city design, yet conventional assessments often rely on coarse proxies such as playground counts. This study quantifies human perception of urban playability at scale by combining crowdsourced street view image classifications collected via Amazon Mechanical Turk with deep learning prediction models. Mapping the georeferenced model outputs across cities enables intuitive spatial evaluation of perceived playability, offering practical insights for sustainable urban planning and child-friendly environmental design.

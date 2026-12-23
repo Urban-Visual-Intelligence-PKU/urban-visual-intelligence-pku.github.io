@@ -8,7 +8,7 @@ year: 2025
 date: 2025-05-22
 venue: The British Journal of Criminology
 authors: Vania Ceccato, Yuhao Kang, Jonatan Abraham, Per Näsman, Fábio Duarte, Song Gao, Lukas Ljungqvist, Fan Zhang, Carlo Ratti
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     This study examines environmental determinants of perceived urban safety in Stockholm, Sweden, by integrating AI-generated safety perception scores from street view imagery, image segmentation, and conventional and crowdsourced datasets within GIS and regression models. After controlling for income, crime, and area attributes, lower safety scores concentrate in industrial and interstitial mixed residential zones dominated by roads. Conversely, higher safety scores align with distinct combinations of buildings, vegetation, and open sky, spanning detached housing to dense inner-city districts, underscoring context-sensitive interventions in road-dominated interstitial areas.

@@ -7,7 +7,7 @@ year: 2020
 date: "2020-07-02"
 venue: "Annals of GIS"
 authors: "Yuhao Kang, Fan Zhang, Song Gao, Hui Lin, Yu Liu"
-members: [fan-zhang]
+members: [fan-zhang, yuhao-kang]
 summary:
   en: >-
     This review systematically examines the application of street view imagery (SVI) for sensing eye-level urban physical environments in public health research across epidemiology, psychology, and geography. Highlighting SVI as a time- and cost-effective alternative to traditional field assessments, the paper outlines its data characteristics and reviews methodologies for image processing and semantic understanding. Finally, it synthesizes persistent data and methodological challenges in quantifying built environments and proposes future research directions to strengthen urban public health studies and practices.
