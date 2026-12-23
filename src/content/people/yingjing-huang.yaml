@@ -4,8 +4,10 @@ name:
 role: alumni
 honorific: dr
 now:
-  en: Postdoc, University of Vienna
-  zh: 维也纳大学博士后
+  position: postdoc
+  org:
+    en: University of Vienna
+    zh: 维也纳大学
 interests:
   en: Geospatial Representation Learning; Responsible GeoAI; Urban Visual AI
   zh: 地理空间表征学习；负责任的地理空间人工智能；城市视觉人工智能

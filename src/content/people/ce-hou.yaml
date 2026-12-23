@@ -3,9 +3,11 @@ name:
   zh: 侯策
 role: alumni
 honorific: dr
-title:
-  en: PhD, The Hong Kong University of Science and Technology
-  zh: 香港科技大学博士
+now:
+  position: phd
+  org:
+    en: The Hong Kong University of Science and Technology
+    zh: 香港科技大学
 avatar: ./avatars/ce-hou.jpg
 links:
   scholar: https://scholar.google.com/citations?user=8SC_Vj4AAAAJ

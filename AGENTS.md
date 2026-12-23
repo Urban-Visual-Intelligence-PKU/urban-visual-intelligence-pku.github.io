@@ -11,7 +11,8 @@ Talk to lab members in the language they use, usually Chinese.
 
 ## Rules
 
-- Every user-facing text field in content is `{ en, zh }` with `en` required. UI strings go in `src/i18n/index.ts` for both languages, never hard-coded in components.
+- **Literal first.** A content field whose values can be listed (role, title, position, honorific, type, theme …) is a literal: a `z.enum` or `reference` in the schema, with the wording of each value in `src/i18n/index.ts`, never free text. When a value is missing, extend the list (`src/lib/positions.ts` for titles and positions) instead of loosening the field. Free text is only for what a person writes themselves (interests, bio, motto, CV entries) or what an official record states (paper titles, authors, venues, institution names).
+- Every free-text field in content is `{ en, zh }` with `en` required. UI strings go in `src/i18n/index.ts` for both languages, never hard-coded in components.
 - Colors and fonts come only from the tokens in `src/styles/global.css`. The site is light only, with no dark mode. Check new UI at desktop and phone widths.
 - Text wraps only where it runs out of room: no `max-width` in `em`/`ch` on text blocks, no `text-wrap: balance`.
 - Project titles are exactly as published, without venue prefixes such as `[NeurIPS 2026]`; the venue goes in `venue`.

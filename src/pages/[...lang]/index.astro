@@ -8,7 +8,7 @@ import Sheet from '../../components/Sheet.astro';
 import MemberSheet from '../../components/MemberSheet.astro';
 import HeroSkyline from '../../components/HeroSkyline.astro';
 import { getLang, href, langParams, pick, useT } from '../../i18n';
-import { altName, getAllProjects, getPeople, getProjects, getThemes, roleOrder } from '../../lib/data';
+import { positionOf, altName, getAllProjects, getPeople, getProjects, getThemes, roleOrder } from '../../lib/data';
 import { markdown } from '../../lib/markdown';
 
 export function getStaticPaths() {
@@ -154,7 +154,7 @@ const fmtDate = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padS
                 <a class="nm" href={href(lang, `/team/${pi.id}/`)} data-sheet={`member-${pi.id}`}>{pick(pi.data.name, lang)}</a>
                 {altName(pi, lang) && <small>{altName(pi, lang)}</small>}
               </h3>
-              {pi.data.title && <p class="role">{pick(pi.data.title, lang)}</p>}
+              {pi.data.title && <p class="role">{positionOf(pi, lang)}</p>}
               {pi.data.bio && <div class="prose" set:html={markdown(pick(pi.data.bio, lang))} />}
               <dl>
                 <dt>{lang === 'zh' ? '研究领域' : 'Research'}</dt>

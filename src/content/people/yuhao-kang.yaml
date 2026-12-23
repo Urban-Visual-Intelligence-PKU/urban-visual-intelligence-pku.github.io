@@ -4,8 +4,10 @@ name:
 role: alumni
 honorific: prof
 now:
-  en: Assistant Professor, The University of Texas at Austin
-  zh: 德克萨斯大学奥斯汀分校助理教授
+  position: assistant-professor
+  org:
+    en: The University of Texas at Austin
+    zh: 德克萨斯大学奥斯汀分校
 interests:
   en: Human-Centered GeoAI; GIScience; Spatial Data Science
   zh: 以人为本的地理空间人工智能；地理信息科学；空间数据科学

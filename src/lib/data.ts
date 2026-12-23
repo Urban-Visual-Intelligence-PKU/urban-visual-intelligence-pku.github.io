@@ -69,7 +69,13 @@ export function altName(p: Person, lang: Lang): string {
 // The line under the name: a past member's current position, else the title, else the role.
 export function positionOf(p: Person, lang: Lang): string {
   const { role, now, title } = p.data;
-  return (role === 'alumni' && pick(now, lang)) || pick(title, lang) || useT(lang)(`member.${role}`);
+  const t = useT(lang);
+  if (role === 'alumni' && now) {
+    const position = t(`position.${now.position}`);
+    const org = pick(now.org, lang);
+    return lang === 'zh' ? `${org}${position}` : `${position}, ${org}`;
+  }
+  return title ? t(`title.${title}`) : t(`member.${role}`);
 }
 
 export function years(p: Person, lang: Lang): string {
