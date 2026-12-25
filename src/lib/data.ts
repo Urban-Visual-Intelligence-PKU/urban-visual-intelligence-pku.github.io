@@ -79,6 +79,8 @@ export function positionOf(p: Person, lang: Lang): string {
 }
 
 export function years(p: Person, lang: Lang): string {
-  const year = p.data.enrollmentYear;
-  return year ? `${useT(lang)('people.enrollmentYear')}: ${year}` : '';
+  const { role, enrollmentYear } = p.data;
+  if (!enrollmentYear) return '';
+  const label = role === 'postdoc' || role === 'assistant' ? 'people.employmentYear' : 'people.enrollmentYear';
+  return `${useT(lang)(label)}: ${enrollmentYear}`;
 }
